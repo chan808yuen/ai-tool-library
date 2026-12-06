@@ -1,0 +1,164 @@
+{
+ "D4Vinci/Scrapling": {
+  "commit_date": "2026-12-03",
+  "release": "v0.5.2",
+  "release_date": "2026-11-29",
+  "sha": "6c61f60fc4bed0e3c673cc425bb5cd29671f39a1"
+ },
+ "Halfofthesky/logic-reasoning-skills": {
+  "commit_date": "2026-11-26",
+  "release": null,
+  "release_date": null,
+  "sha": "bc2dd9ec979973877a376f01732d07bbed24c826"
+ },
+ "JiaFeiMiao-K-Cat/DiscImageStudio": {
+  "commit_date": "2026-12-02",
+  "release": "v1.8.0",
+  "release_date": "2026-12-01",
+  "sha": "1932c5e8141656c5d66e8a410cd2cb85699d14c2"
+ },
+ "OpenMontageInc/OpenMontage": {
+  "commit_date": "2026-12-01",
+  "release": null,
+  "release_date": null,
+  "sha": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745"
+ },
+ "Wangdev0/ebti": {
+  "commit_date": "2026-12-01",
+  "release": "v1.0.0",
+  "release_date": "2026-12-01",
+  "sha": "e19920c99e4e5d3f65ddb5c4c36ebd37c8fcfb7b"
+ },
+ "ZhuLinsen/daily_stock_analysis": {
+  "commit_date": "2026-12-06",
+  "release": "v3.35.0",
+  "release_date": "2026-11-16",
+  "sha": "7630c4cd4953404e082ec04b5436327d96b1f343"
+ },
+ "ag-ui-protocol/ag-ui": {
+  "commit_date": "2026-12-04",
+  "release": "release/2026-12-03",
+  "release_date": "2026-12-03",
+  "sha": "5134ca206a97de2ca979fc176f33205f021d4be9"
+ },
+ "akfamily/akshare": {
+  "commit_date": "2026-12-04",
+  "release": "v1.20.74",
+  "release_date": "2026-12-04",
+  "sha": "0aa4d480560b67493da1af3ef40055c1d0590beb"
+ },
+ "anthropics/skills": {
+  "commit_date": "2026-12-04",
+  "release": null,
+  "release_date": null,
+  "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+ },
+ "cloudflare/security-audit-skill": {
+  "commit_date": "2026-09-14",
+  "release": null,
+  "release_date": null,
+  "sha": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8"
+ },
+ "getzep/graphiti": {
+  "commit_date": "2026-12-01",
+  "release": "mcp-v1.1.5",
+  "release_date": "2026-11-24",
+  "sha": "736cc2a1bf96a375242c94d2642b5ecb1b1fe1e2"
+ },
+ "google/skills": {
+  "commit_date": "2026-12-06",
+  "release": null,
+  "release_date": null,
+  "sha": "a213dd0521bcd703807c34982129379c87c22835"
+ },
+ "janestreet/agent_skills": {
+  "commit_date": "2026-11-30",
+  "release": null,
+  "release_date": null,
+  "sha": "45a7e47ad18b692e0df94df5619bc38b482f3d51"
+ },
+ "kajisho5/ffmpeg-skill": {
+  "commit_date": "2026-12-05",
+  "release": "v4.40.9",
+  "release_date": "2026-12-05",
+  "sha": "7d7c17b031631308c8a0aaefbd5b3e3211b62930"
+ },
+ "makenotion/notion-mcp-server": {
+  "commit_date": "2026-10-29",
+  "release": "v2.1.0",
+  "release_date": "2026-01-31",
+  "sha": "cf16e5c20bfbfb98ecec1227f210ef0ae3abebe5"
+ },
+ "mattpocock/skills": {
+  "commit_date": "2026-12-05",
+  "release": "v1.3.2",
+  "release_date": "2026-10-29",
+  "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc"
+ },
+ "microsoft/graphrag": {
+  "commit_date": "2026-11-30",
+  "release": "v3.3.0",
+  "release_date": "2026-10-08",
+  "sha": "ad2c4f33cbb2c4b981bab7c0be23613c339b7d13"
+ },
+ "microsoft/markitdown": {
+  "commit_date": "2026-12-03",
+  "release": "v0.1.10",
+  "release_date": "2026-12-03",
+  "sha": "06dd724d5ea980f03a25de87a02f5d25c68addd3"
+ },
+ "microsoft/playwright": {
+  "commit_date": "2026-12-05",
+  "release": "v1.65.2",
+  "release_date": "2026-12-01",
+  "sha": "2cfa0bc6777a4b385a39d02c398738c850f03602"
+ },
+ "neo4j-labs/llm-graph-builder": {
+  "commit_date": "2026-10-23",
+  "release": "v0.8.7",
+  "release_date": "2026-07-23",
+  "sha": "a728de68d8c75720081816d47b5900a84d93fdcf"
+ },
+ "obsidianmd/obsidian-skills": {
+  "commit_date": "2026-11-26",
+  "release": "1.2.3",
+  "release_date": "2026-11-25",
+  "sha": "9c9560a870fd490b0e1a847f2c8401a50e2d931d"
+ },
+ "ranaroussi/yfinance": {
+  "commit_date": "2026-11-28",
+  "release": "1.8.0",
+  "release_date": "2026-11-03",
+  "sha": "8bbe0698f6894af24caec2f06606b42bbb55b7c4"
+ },
+ "scrapy/scrapy": {
+  "commit_date": "2026-12-03",
+  "release": "2.20.0",
+  "release_date": "2026-11-06",
+  "sha": "d890731bd74d2da560df5d1e77e7004400fc1e82"
+ },
+ "sherlock-project/sherlock": {
+  "commit_date": "2026-12-03",
+  "release": "v0.16.2",
+  "release_date": "2026-09-08",
+  "sha": "8d04b636979db6f0895c16e2526e7e21f0184526"
+ },
+ "topoteretes/cognee": {
+  "commit_date": "2026-12-04",
+  "release": "v1.6.12",
+  "release_date": "2026-12-04",
+  "sha": "351fc3274bd7697307e5caec3cd487fdcac62329"
+ },
+ "tradermonty/claude-trading-skills": {
+  "commit_date": "2026-12-06",
+  "release": null,
+  "release_date": null,
+  "sha": "29d3dddaf799d7c4be2412e1051b95f2ba301560"
+ },
+ "yt-dlp/yt-dlp": {
+  "commit_date": "2026-12-06",
+  "release": "2026.12.06",
+  "release_date": "2026-12-06",
+  "sha": "8e2116f51251506f0f041f089695a375b528ed4b"
+ }
+}
