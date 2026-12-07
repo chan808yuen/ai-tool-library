@@ -1,0 +1,6 @@
+# 名冊以外須監察的項目（每行一個 owner/repo；# 開頭為註解）
+# 已安裝但未入名冊的 skill 上游
+cathrynlavery/diagram-design
+# 用戶自家公開倉庫
+chan808yuen/design-library
+chan808yuen/ai-tool-library
