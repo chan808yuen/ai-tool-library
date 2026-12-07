@@ -3,162 +3,210 @@
   "commit_date": "2026-12-07",
   "release": "v0.5.3",
   "release_date": "2026-12-06",
-  "sha": "6a884032968ca97fb503d9628848454e59b06f10"
+  "sha": "6a884032968ca97fb503d9628848454e59b06f10",
+  "subject": "docs: add a new sponsor"
  },
  "Halfofthesky/logic-reasoning-skills": {
   "commit_date": "2026-11-26",
   "release": null,
   "release_date": null,
-  "sha": "bc2dd9ec979973877a376f01732d07bbed24c826"
+  "sha": "bc2dd9ec979973877a376f01732d07bbed24c826",
+  "subject": "README: add CARS to See also"
  },
  "JiaFeiMiao-K-Cat/DiscImageStudio": {
   "commit_date": "2026-12-07",
   "release": "v1.8.0",
   "release_date": "2026-12-01",
-  "sha": "8c29ae93d5a6785f5a754b7e3d4491d6cc2e4e1b"
+  "sha": "8c29ae93d5a6785f5a754b7e3d4491d6cc2e4e1b",
+  "subject": "Collect 18 measured disc presets from upstream contributions"
  },
  "OpenMontageInc/OpenMontage": {
   "commit_date": "2026-12-01",
   "release": null,
   "release_date": null,
-  "sha": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745"
+  "sha": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
+  "subject": "fix(video_compose): isolate props for concurrent Remotion re…"
  },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
   "release": "v1.0.0",
   "release_date": "2026-12-01",
-  "sha": "e19920c99e4e5d3f65ddb5c4c36ebd37c8fcfb7b"
+  "sha": "e19920c99e4e5d3f65ddb5c4c36ebd37c8fcfb7b",
+  "subject": "Merge pull request #9 from Wangdev0/project-templates"
  },
  "ZhuLinsen/daily_stock_analysis": {
   "commit_date": "2026-12-06",
   "release": "v3.36.0",
   "release_date": "2026-12-06",
-  "sha": "c70a4a528dd73d828e909f8ce8f188526f3a976d"
+  "sha": "c70a4a528dd73d828e909f8ce8f188526f3a976d",
+  "subject": "fix(desktop): sign nested frameworks before Contents/MacOS b…"
  },
  "ag-ui-protocol/ag-ui": {
   "commit_date": "2026-12-04",
   "release": "release/2026-12-03",
   "release_date": "2026-12-03",
-  "sha": "5134ca206a97de2ca979fc176f33205f021d4be9"
+  "sha": "5134ca206a97de2ca979fc176f33205f021d4be9",
+  "subject": "Merge pull request #3417 from aditigaur27/feat/langgraph-too…"
  },
  "akfamily/akshare": {
   "commit_date": "2026-12-04",
   "release": "v1.20.74",
   "release_date": "2026-12-04",
-  "sha": "0aa4d480560b67493da1af3ef40055c1d0590beb"
+  "sha": "0aa4d480560b67493da1af3ef40055c1d0590beb",
+  "subject": "feat: 新增 stock_dzjy_detail_em 个股大宗交易明细接口，发布 1.20.74"
  },
  "anthropics/skills": {
   "commit_date": "2026-12-04",
   "release": null,
   "release_date": null,
-  "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+  "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "subject": "Update claude-api skill: harness audit, vision, and SDK exam…"
+ },
+ "cathrynlavery/diagram-design": {
+  "commit_date": "2026-12-06",
+  "release": null,
+  "release_date": null,
+  "sha": "bba73a8115d619bf7b48256b1bf81d5351f26463",
+  "subject": "chore(release): bump plugin manifests to 2.6.194"
+ },
+ "chan808yuen/ai-tool-library": {
+  "commit_date": "2026-12-07",
+  "release": null,
+  "release_date": null,
+  "sha": "ceaf12be647461dbd27bb8db581c463ef74e12f8",
+  "subject": "完善自動檢查程式：全倉庫覆蓋、失敗可見、附最新提交標題"
+ },
+ "chan808yuen/design-library": {
+  "commit_date": "2026-12-06",
+  "release": null,
+  "release_date": null,
+  "sha": "055ce6dfada3be7ac9c6b27276e7cbd61421eaf3",
+  "subject": "新增 check-upstream 工作流（每日自動檢查上游品牌清單）"
  },
  "cloudflare/security-audit-skill": {
   "commit_date": "2026-09-14",
   "release": null,
   "release_date": null,
-  "sha": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8"
+  "sha": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+  "subject": "Clarify guidance and full audit modes"
  },
  "getzep/graphiti": {
   "commit_date": "2026-12-01",
   "release": "mcp-v1.1.5",
   "release_date": "2026-11-24",
-  "sha": "736cc2a1bf96a375242c94d2642b5ecb1b1fe1e2"
+  "sha": "736cc2a1bf96a375242c94d2642b5ecb1b1fe1e2",
+  "subject": "test: check that the read gets the edge endpoints from the r…"
  },
  "google/skills": {
   "commit_date": "2026-12-07",
   "release": null,
   "release_date": null,
-  "sha": "ba7205d96bfaf198fb34e4887bef783aa0df299f"
+  "sha": "ee0e13091e3db644f15d0e3eefb85f850cfa0dde",
+  "subject": "Add the v0.1.0 `mldiagnostics-mlrun-discovery` Google Cloud …"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
   "release": null,
   "release_date": null,
-  "sha": "45a7e47ad18b692e0df94df5619bc38b482f3d51"
+  "sha": "45a7e47ad18b692e0df94df5619bc38b482f3d51",
+  "subject": "Update CONTRIBUTING.md"
  },
  "kajisho5/ffmpeg-skill": {
   "commit_date": "2026-12-07",
   "release": "v4.40.11",
   "release_date": "2026-12-07",
-  "sha": "f282621d55f25e8ded02afb369e7b996918b6854"
+  "sha": "f282621d55f25e8ded02afb369e7b996918b6854",
+  "subject": "chore(release): bump version to 4.40.11 [skip ci]"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-10-29",
   "release": "v2.1.0",
   "release_date": "2026-01-31",
-  "sha": "cf16e5c20bfbfb98ecec1227f210ef0ae3abebe5"
+  "sha": "cf16e5c20bfbfb98ecec1227f210ef0ae3abebe5",
+  "subject": "Upgrades both Docker build and runtime stages to Node 22 (#3…"
  },
  "mattpocock/skills": {
   "commit_date": "2026-12-07",
   "release": "v1.3.2",
   "release_date": "2026-10-29",
-  "sha": "3744ea927a04433bce380acf70dcb4e7aa18c217"
+  "sha": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+  "subject": "setup-ts-deep-modules: catch type-only deep imports, explain…"
  },
  "microsoft/graphrag": {
   "commit_date": "2026-11-30",
   "release": "v3.3.0",
   "release_date": "2026-10-08",
-  "sha": "ad2c4f33cbb2c4b981bab7c0be23613c339b7d13"
+  "sha": "ad2c4f33cbb2c4b981bab7c0be23613c339b7d13",
+  "subject": "feat: Add Copilot chat and embeddings via LiteLLM (#2634)"
  },
  "microsoft/markitdown": {
   "commit_date": "2026-12-03",
   "release": "v0.1.10",
   "release_date": "2026-12-03",
-  "sha": "06dd724d5ea980f03a25de87a02f5d25c68addd3"
+  "sha": "06dd724d5ea980f03a25de87a02f5d25c68addd3",
+  "subject": "Bumped the mcp version. (#2958)"
  },
  "microsoft/playwright": {
   "commit_date": "2026-12-05",
   "release": "v1.65.2",
   "release_date": "2026-12-01",
-  "sha": "2cfa0bc6777a4b385a39d02c398738c850f03602"
+  "sha": "2cfa0bc6777a4b385a39d02c398738c850f03602",
+  "subject": "test(screencast): do not read the mp4 file of a running reco…"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
   "release": "v0.8.7",
   "release_date": "2026-07-23",
-  "sha": "a728de68d8c75720081816d47b5900a84d93fdcf"
+  "sha": "a728de68d8c75720081816d47b5900a84d93fdcf",
+  "subject": "Staging code to main (#1649)"
  },
  "obsidianmd/obsidian-skills": {
   "commit_date": "2026-11-26",
   "release": "1.2.3",
   "release_date": "2026-11-25",
-  "sha": "9c9560a870fd490b0e1a847f2c8401a50e2d931d"
+  "sha": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+  "subject": "README: Link the Hermes Marketplace"
  },
  "ranaroussi/yfinance": {
   "commit_date": "2026-11-28",
   "release": "1.8.0",
   "release_date": "2026-11-03",
-  "sha": "8bbe0698f6894af24caec2f06606b42bbb55b7c4"
+  "sha": "8bbe0698f6894af24caec2f06606b42bbb55b7c4",
+  "subject": "CONTRIBUTING.md: add note on AI coding"
  },
  "scrapy/scrapy": {
   "commit_date": "2026-12-03",
   "release": "2.20.0",
   "release_date": "2026-11-06",
-  "sha": "d890731bd74d2da560df5d1e77e7004400fc1e82"
+  "sha": "d890731bd74d2da560df5d1e77e7004400fc1e82",
+  "subject": "Bump the github-actions group across 1 directory with 3 upda…"
  },
  "sherlock-project/sherlock": {
   "commit_date": "2026-12-03",
   "release": "v0.16.2",
   "release_date": "2026-09-08",
-  "sha": "8d04b636979db6f0895c16e2526e7e21f0184526"
+  "sha": "8d04b636979db6f0895c16e2526e7e21f0184526",
+  "subject": "Fix Python 3.9 compatibility for PEP 604 union annotations (…"
  },
  "topoteretes/cognee": {
   "commit_date": "2026-12-04",
   "release": "v1.6.12",
   "release_date": "2026-12-04",
-  "sha": "351fc3274bd7697307e5caec3cd487fdcac62329"
+  "sha": "351fc3274bd7697307e5caec3cd487fdcac62329",
+  "subject": "chore(mcp): Pin and lock cognee 1.6.12 in cognee-mcp (#7038)"
  },
  "tradermonty/claude-trading-skills": {
   "commit_date": "2026-12-06",
   "release": null,
   "release_date": null,
-  "sha": "4f936fa958bbb1ee30c94dca1e70c9f40744db8b"
+  "sha": "4f936fa958bbb1ee30c94dca1e70c9f40744db8b",
+  "subject": "feat(trade-hypothesis-ideator): design and validate strategi…"
  },
  "yt-dlp/yt-dlp": {
   "commit_date": "2026-12-06",
   "release": "2026.12.06",
   "release_date": "2026-12-06",
-  "sha": "8a9aca7067428e6f51179854f51da86d2c8dfab9"
+  "sha": "8a9aca7067428e6f51179854f51da86d2c8dfab9",
+  "subject": "[ie/youtube] Give clear warnings for gated videos (#18202)"
  }
 }
