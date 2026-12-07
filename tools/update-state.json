@@ -1,9 +1,9 @@
 {
  "D4Vinci/Scrapling": {
-  "commit_date": "2026-12-03",
-  "release": "v0.5.2",
-  "release_date": "2026-11-29",
-  "sha": "6c61f60fc4bed0e3c673cc425bb5cd29671f39a1"
+  "commit_date": "2026-12-07",
+  "release": "v0.5.3",
+  "release_date": "2026-12-06",
+  "sha": "6a884032968ca97fb503d9628848454e59b06f10"
  },
  "Halfofthesky/logic-reasoning-skills": {
   "commit_date": "2026-11-26",
@@ -12,10 +12,10 @@
   "sha": "bc2dd9ec979973877a376f01732d07bbed24c826"
  },
  "JiaFeiMiao-K-Cat/DiscImageStudio": {
-  "commit_date": "2026-12-02",
+  "commit_date": "2026-12-07",
   "release": "v1.8.0",
   "release_date": "2026-12-01",
-  "sha": "1932c5e8141656c5d66e8a410cd2cb85699d14c2"
+  "sha": "8c29ae93d5a6785f5a754b7e3d4491d6cc2e4e1b"
  },
  "OpenMontageInc/OpenMontage": {
   "commit_date": "2026-12-01",
@@ -31,9 +31,9 @@
  },
  "ZhuLinsen/daily_stock_analysis": {
   "commit_date": "2026-12-06",
-  "release": "v3.35.0",
-  "release_date": "2026-11-16",
-  "sha": "7630c4cd4953404e082ec04b5436327d96b1f343"
+  "release": "v3.36.0",
+  "release_date": "2026-12-06",
+  "sha": "c70a4a528dd73d828e909f8ce8f188526f3a976d"
  },
  "ag-ui-protocol/ag-ui": {
   "commit_date": "2026-12-04",
@@ -66,10 +66,10 @@
   "sha": "736cc2a1bf96a375242c94d2642b5ecb1b1fe1e2"
  },
  "google/skills": {
-  "commit_date": "2026-12-06",
+  "commit_date": "2026-12-07",
   "release": null,
   "release_date": null,
-  "sha": "a213dd0521bcd703807c34982129379c87c22835"
+  "sha": "ba7205d96bfaf198fb34e4887bef783aa0df299f"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -78,10 +78,10 @@
   "sha": "45a7e47ad18b692e0df94df5619bc38b482f3d51"
  },
  "kajisho5/ffmpeg-skill": {
-  "commit_date": "2026-12-05",
-  "release": "v4.40.9",
-  "release_date": "2026-12-05",
-  "sha": "7d7c17b031631308c8a0aaefbd5b3e3211b62930"
+  "commit_date": "2026-12-07",
+  "release": "v4.40.11",
+  "release_date": "2026-12-07",
+  "sha": "f282621d55f25e8ded02afb369e7b996918b6854"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-10-29",
@@ -90,10 +90,10 @@
   "sha": "cf16e5c20bfbfb98ecec1227f210ef0ae3abebe5"
  },
  "mattpocock/skills": {
-  "commit_date": "2026-12-05",
+  "commit_date": "2026-12-07",
   "release": "v1.3.2",
   "release_date": "2026-10-29",
-  "sha": "f72828b1963140a33111a18bb3c4c64ebac305bc"
+  "sha": "3744ea927a04433bce380acf70dcb4e7aa18c217"
  },
  "microsoft/graphrag": {
   "commit_date": "2026-11-30",
@@ -153,12 +153,12 @@
   "commit_date": "2026-12-06",
   "release": null,
   "release_date": null,
-  "sha": "29d3dddaf799d7c4be2412e1051b95f2ba301560"
+  "sha": "4f936fa958bbb1ee30c94dca1e70c9f40744db8b"
  },
  "yt-dlp/yt-dlp": {
   "commit_date": "2026-12-06",
   "release": "2026.12.06",
   "release_date": "2026-12-06",
-  "sha": "8e2116f51251506f0f041f089695a375b528ed4b"
+  "sha": "8a9aca7067428e6f51179854f51da86d2c8dfab9"
  }
 }
