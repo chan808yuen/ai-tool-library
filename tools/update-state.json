@@ -1,10 +1,10 @@
 {
  "D4Vinci/Scrapling": {
-  "commit_date": "2026-12-07",
+  "commit_date": "2026-12-08",
   "release": "v0.5.3",
   "release_date": "2026-12-06",
-  "sha": "6a884032968ca97fb503d9628848454e59b06f10",
-  "subject": "docs: add a new sponsor"
+  "sha": "d36a41dcd85902b546d896a5497804ee33f1ff8f",
+  "subject": "docs: remove a sponsor"
  },
  "Halfofthesky/logic-reasoning-skills": {
   "commit_date": "2026-11-26",
@@ -35,25 +35,25 @@
   "subject": "Merge pull request #9 from Wangdev0/project-templates"
  },
  "ZhuLinsen/daily_stock_analysis": {
-  "commit_date": "2026-12-07",
+  "commit_date": "2026-12-08",
   "release": "v3.36.0",
   "release_date": "2026-12-06",
-  "sha": "b3635f46a526b5524a0c8dbe1b3cd9e4de8c7f05",
-  "subject": "fix: preserve US buy decisions without capital flow coverage…"
+  "sha": "c170cf1fdf4e187b01f6a11aa92bde2d778de99f",
+  "subject": "fix(alerts): drop partial today bar regardless of row order …"
  },
  "ag-ui-protocol/ag-ui": {
-  "commit_date": "2026-12-07",
-  "release": "release/2026-12-03",
-  "release_date": "2026-12-03",
-  "sha": "1d7d1054cce0589e59df9328ce1387ecd96beef1",
-  "subject": "Merge pull request #3486 from Zhuoang2/fix/3473-zod-tree-sha…"
+  "commit_date": "2026-12-08",
+  "release": "release/2026-12-08",
+  "release_date": "2026-12-08",
+  "sha": "887c180fc9ef1711f2e48d0268b85a21c72023ea",
+  "subject": "Merge pull request #3600 from ag-ui-protocol/release/next"
  },
  "akfamily/akshare": {
-  "commit_date": "2026-12-04",
-  "release": "v1.20.74",
-  "release_date": "2026-12-04",
-  "sha": "0aa4d480560b67493da1af3ef40055c1d0590beb",
-  "subject": "feat: 新增 stock_dzjy_detail_em 个股大宗交易明细接口，发布 1.20.74"
+  "commit_date": "2026-12-08",
+  "release": "v1.20.75",
+  "release_date": "2026-12-08",
+  "sha": "e72dd7b94f79fa10e9bc395f163d9810ead8a893",
+  "subject": "fix: 修复 futures_spot_price 在氢氧化锂上市后返回空表，发布 1.20.75"
  },
  "anthropics/skills": {
   "commit_date": "2026-12-04",
@@ -63,18 +63,18 @@
   "subject": "Update claude-api skill: harness audit, vision, and SDK exam…"
  },
  "cathrynlavery/diagram-design": {
-  "commit_date": "2026-12-07",
+  "commit_date": "2026-12-08",
   "release": null,
   "release_date": null,
-  "sha": "1bb5245b95b6c61cc66e616e13005cb8ded7ad36",
-  "subject": "chore(release): bump plugin manifests to 2.6.196"
+  "sha": "6b8ce869315da52c66f9b396fdaeeb0792281949",
+  "subject": "chore(release): bump plugin manifests to 2.6.206"
  },
  "chan808yuen/ai-tool-library": {
-  "commit_date": "2026-12-07",
+  "commit_date": "2026-12-08",
   "release": null,
   "release_date": null,
-  "sha": "864a462c1168fbc8f1e5cf0b1f756c23f943692d",
-  "subject": "更新名冊：自動檢查記入新更新"
+  "sha": "a7003f85cac7c03b7ba965d4a447b152f6beefec",
+  "subject": "更新名冊：2026-12-08 兩日檢查記入新更新（6 項上游新提交）"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-06",
@@ -98,11 +98,11 @@
   "subject": "test: check that the read gets the edge endpoints from the r…"
  },
  "google/skills": {
-  "commit_date": "2026-12-07",
+  "commit_date": "2026-12-08",
   "release": null,
   "release_date": null,
-  "sha": "5de478fe4e2f0210c4efdf5e18c749cce7bea3e5",
-  "subject": "Add Amazon Redshift support (`export_redshift_tables_templat…"
+  "sha": "7ed844c6ea4113a9a845657bf83078254a5de22f",
+  "subject": "Add Google Cloud Integration Connectors troubleshooting and …"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -126,11 +126,11 @@
   "subject": "Upgrades both Docker build and runtime stages to Node 22 (#3…"
  },
  "mattpocock/skills": {
-  "commit_date": "2026-12-07",
+  "commit_date": "2026-12-08",
   "release": "v1.3.2",
   "release_date": "2026-10-29",
-  "sha": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
-  "subject": "setup-ts-deep-modules: catch type-only deep imports, explain…"
+  "sha": "9169c92c5e536f285f006f878095963b4afc675e",
+  "subject": "plugin: declare the version in marketplace.json and sync it …"
  },
  "microsoft/graphrag": {
   "commit_date": "2026-11-30",
@@ -203,10 +203,10 @@
   "subject": "Merge pull request #958 from iyuzhang/fix/report-skipped-lau…"
  },
  "yt-dlp/yt-dlp": {
-  "commit_date": "2026-12-06",
+  "commit_date": "2026-12-08",
   "release": "2026.12.06",
   "release_date": "2026-12-06",
-  "sha": "8a9aca7067428e6f51179854f51da86d2c8dfab9",
-  "subject": "[ie/youtube] Give clear warnings for gated videos (#18202)"
+  "sha": "65bef5dc8cfe1776c4d79da35e439dbdbb13a708",
+  "subject": "Restore backwards compat and fix docs for format filtering (…"
  }
 }
