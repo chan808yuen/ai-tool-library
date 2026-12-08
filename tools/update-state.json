@@ -35,18 +35,18 @@
   "subject": "Merge pull request #9 from Wangdev0/project-templates"
  },
  "ZhuLinsen/daily_stock_analysis": {
-  "commit_date": "2026-12-06",
+  "commit_date": "2026-12-07",
   "release": "v3.36.0",
   "release_date": "2026-12-06",
-  "sha": "c70a4a528dd73d828e909f8ce8f188526f3a976d",
-  "subject": "fix(desktop): sign nested frameworks before Contents/MacOS b…"
+  "sha": "b3635f46a526b5524a0c8dbe1b3cd9e4de8c7f05",
+  "subject": "fix: preserve US buy decisions without capital flow coverage…"
  },
  "ag-ui-protocol/ag-ui": {
-  "commit_date": "2026-12-04",
+  "commit_date": "2026-12-07",
   "release": "release/2026-12-03",
   "release_date": "2026-12-03",
-  "sha": "5134ca206a97de2ca979fc176f33205f021d4be9",
-  "subject": "Merge pull request #3417 from aditigaur27/feat/langgraph-too…"
+  "sha": "1d7d1054cce0589e59df9328ce1387ecd96beef1",
+  "subject": "Merge pull request #3486 from Zhuoang2/fix/3473-zod-tree-sha…"
  },
  "akfamily/akshare": {
   "commit_date": "2026-12-04",
@@ -63,18 +63,18 @@
   "subject": "Update claude-api skill: harness audit, vision, and SDK exam…"
  },
  "cathrynlavery/diagram-design": {
-  "commit_date": "2026-12-06",
+  "commit_date": "2026-12-07",
   "release": null,
   "release_date": null,
-  "sha": "bba73a8115d619bf7b48256b1bf81d5351f26463",
-  "subject": "chore(release): bump plugin manifests to 2.6.194"
+  "sha": "1bb5245b95b6c61cc66e616e13005cb8ded7ad36",
+  "subject": "chore(release): bump plugin manifests to 2.6.196"
  },
  "chan808yuen/ai-tool-library": {
   "commit_date": "2026-12-07",
   "release": null,
   "release_date": null,
-  "sha": "ceaf12be647461dbd27bb8db581c463ef74e12f8",
-  "subject": "完善自動檢查程式：全倉庫覆蓋、失敗可見、附最新提交標題"
+  "sha": "864a462c1168fbc8f1e5cf0b1f756c23f943692d",
+  "subject": "更新名冊：自動檢查記入新更新"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-06",
@@ -101,8 +101,8 @@
   "commit_date": "2026-12-07",
   "release": null,
   "release_date": null,
-  "sha": "ee0e13091e3db644f15d0e3eefb85f850cfa0dde",
-  "subject": "Add the v0.1.0 `mldiagnostics-mlrun-discovery` Google Cloud …"
+  "sha": "5de478fe4e2f0210c4efdf5e18c749cce7bea3e5",
+  "subject": "Add Amazon Redshift support (`export_redshift_tables_templat…"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -147,11 +147,11 @@
   "subject": "Bumped the mcp version. (#2958)"
  },
  "microsoft/playwright": {
-  "commit_date": "2026-12-05",
+  "commit_date": "2026-12-08",
   "release": "v1.65.2",
   "release_date": "2026-12-01",
-  "sha": "2cfa0bc6777a4b385a39d02c398738c850f03602",
-  "subject": "test(screencast): do not read the mp4 file of a running reco…"
+  "sha": "5c5b53596461a77ffcd50de8bd50e61eb3202afe",
+  "subject": "chore(skills): fix Claude skill frontmatter (#44592)"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
@@ -196,11 +196,11 @@
   "subject": "chore(mcp): Pin and lock cognee 1.6.12 in cognee-mcp (#7038)"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-06",
+  "commit_date": "2026-12-08",
   "release": null,
   "release_date": null,
-  "sha": "4f936fa958bbb1ee30c94dca1e70c9f40744db8b",
-  "subject": "feat(trade-hypothesis-ideator): design and validate strategi…"
+  "sha": "d8d8acb61ac4f17e9ca11a6a5cef6d1fee248cff",
+  "subject": "Merge pull request #958 from iyuzhang/fix/report-skipped-lau…"
  },
  "yt-dlp/yt-dlp": {
   "commit_date": "2026-12-06",
