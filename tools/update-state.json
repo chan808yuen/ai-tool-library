@@ -21,11 +21,11 @@
   "subject": "Collect 18 measured disc presets from upstream contributions"
  },
  "OpenMontageInc/OpenMontage": {
-  "commit_date": "2026-12-01",
+  "commit_date": "2026-12-08",
   "release": null,
   "release_date": null,
-  "sha": "ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745",
-  "subject": "fix(video_compose): isolate props for concurrent Remotion re…"
+  "sha": "4b5c6d96a37d0e271737e51ba7e1ec4627eb5957",
+  "subject": "fix(video): import Any in hunyuan_video (#997)"
  },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
@@ -35,25 +35,25 @@
   "subject": "Merge pull request #9 from Wangdev0/project-templates"
  },
  "ZhuLinsen/daily_stock_analysis": {
-  "commit_date": "2026-12-08",
+  "commit_date": "2026-12-09",
   "release": "v3.36.0",
   "release_date": "2026-12-06",
-  "sha": "c170cf1fdf4e187b01f6a11aa92bde2d778de99f",
-  "subject": "fix(alerts): drop partial today bar regardless of row order …"
+  "sha": "3bf82d42e494e0a52aeadf400747746a4e947c97",
+  "subject": "fix: 区分资金流取数失败、当前源未启用与标的覆盖限制 (#2800)"
  },
  "ag-ui-protocol/ag-ui": {
   "commit_date": "2026-12-08",
   "release": "release/2026-12-08",
   "release_date": "2026-12-08",
-  "sha": "887c180fc9ef1711f2e48d0268b85a21c72023ea",
-  "subject": "Merge pull request #3600 from ag-ui-protocol/release/next"
+  "sha": "e7a89e1d02d1c4986125d56321c8984b70986b08",
+  "subject": "Merge pull request #3604 from ag-ui-protocol/release/next"
  },
  "akfamily/akshare": {
-  "commit_date": "2026-12-08",
-  "release": "v1.20.75",
-  "release_date": "2026-12-08",
-  "sha": "e72dd7b94f79fa10e9bc395f163d9810ead8a893",
-  "subject": "fix: 修复 futures_spot_price 在氢氧化锂上市后返回空表，发布 1.20.75"
+  "commit_date": "2026-12-09",
+  "release": "v1.20.76",
+  "release_date": "2026-12-09",
+  "sha": "ddb92867e83e857faa74f9ff3f15789002fc972f",
+  "subject": "fix: 发布 1.20.76，更正 bond_composite_index_cbond 的日期并限制 futures…"
  },
  "anthropics/skills": {
   "commit_date": "2026-12-04",
@@ -63,18 +63,18 @@
   "subject": "Update claude-api skill: harness audit, vision, and SDK exam…"
  },
  "cathrynlavery/diagram-design": {
-  "commit_date": "2026-12-08",
+  "commit_date": "2026-12-09",
   "release": null,
   "release_date": null,
-  "sha": "6b8ce869315da52c66f9b396fdaeeb0792281949",
-  "subject": "chore(release): bump plugin manifests to 2.6.206"
+  "sha": "c3865e1ff9fad11172e1fc3316ce6b30112c878e",
+  "subject": "chore(release): bump plugin manifests to 2.6.214"
  },
  "chan808yuen/ai-tool-library": {
   "commit_date": "2026-12-08",
   "release": null,
   "release_date": null,
-  "sha": "a7003f85cac7c03b7ba965d4a447b152f6beefec",
-  "subject": "更新名冊：2026-12-08 兩日檢查記入新更新（6 項上游新提交）"
+  "sha": "e7635bbab5c579ea04b9125c1b74d8a43a95db54",
+  "subject": "更新名冊：自動檢查記入新更新"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-06",
@@ -91,18 +91,18 @@
   "subject": "Clarify guidance and full audit modes"
  },
  "getzep/graphiti": {
-  "commit_date": "2026-12-01",
+  "commit_date": "2026-12-08",
   "release": "mcp-v1.1.5",
   "release_date": "2026-11-24",
-  "sha": "736cc2a1bf96a375242c94d2642b5ecb1b1fe1e2",
-  "subject": "test: check that the read gets the edge endpoints from the r…"
+  "sha": "73499b82056de97cb3359e1bd84c98696c7ef39b",
+  "subject": "Release Graphiti 1.0.0rc1: merge release/v1.0.0 into main (#…"
  },
  "google/skills": {
-  "commit_date": "2026-12-08",
+  "commit_date": "2026-12-09",
   "release": null,
   "release_date": null,
-  "sha": "7ed844c6ea4113a9a845657bf83078254a5de22f",
-  "subject": "Add Google Cloud Integration Connectors troubleshooting and …"
+  "sha": "9882a4e7a2ca7283e4208465b48f6016e104afe4",
+  "subject": "Align `google-cloud-networking-observability` (`v1.0.19`) re…"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -126,11 +126,11 @@
   "subject": "Upgrades both Docker build and runtime stages to Node 22 (#3…"
  },
  "mattpocock/skills": {
-  "commit_date": "2026-12-08",
+  "commit_date": "2026-12-09",
   "release": "v1.3.2",
   "release_date": "2026-10-29",
-  "sha": "9169c92c5e536f285f006f878095963b4afc675e",
-  "subject": "plugin: declare the version in marketplace.json and sync it …"
+  "sha": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+  "subject": "grilling: done means every fact looked up (#1574)"
  },
  "microsoft/graphrag": {
   "commit_date": "2026-11-30",
@@ -147,11 +147,11 @@
   "subject": "Bumped the mcp version. (#2958)"
  },
  "microsoft/playwright": {
-  "commit_date": "2026-12-08",
+  "commit_date": "2026-12-09",
   "release": "v1.65.2",
   "release_date": "2026-12-01",
-  "sha": "5c5b53596461a77ffcd50de8bd50e61eb3202afe",
-  "subject": "chore(skills): fix Claude skill frontmatter (#44592)"
+  "sha": "29b1028174c0ccb9654d2353504b0bf101b4e871",
+  "subject": "feat(firefox): roll to r1586 (#44632)"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
@@ -196,17 +196,17 @@
   "subject": "chore(mcp): Pin and lock cognee 1.6.12 in cognee-mcp (#7038)"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-08",
+  "commit_date": "2026-12-09",
   "release": null,
   "release_date": null,
-  "sha": "d8d8acb61ac4f17e9ca11a6a5cef6d1fee248cff",
-  "subject": "Merge pull request #958 from iyuzhang/fix/report-skipped-lau…"
+  "sha": "b3d4b4a9e021e16c183904df3de4367925f99e47",
+  "subject": "Merge pull request #1002 from tradermonty/fix/969-screeners-…"
  },
  "yt-dlp/yt-dlp": {
-  "commit_date": "2026-12-08",
+  "commit_date": "2026-12-09",
   "release": "2026.12.06",
   "release_date": "2026-12-06",
-  "sha": "65bef5dc8cfe1776c4d79da35e439dbdbb13a708",
-  "subject": "Restore backwards compat and fix docs for format filtering (…"
+  "sha": "518fb6b14aceebb8c674a93946150ae71ff01b06",
+  "subject": "[update] Use `YTDLP_UPDATER_TOKEN` env var for GitHub auth (…"
  }
 }
