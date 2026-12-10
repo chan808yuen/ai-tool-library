@@ -21,11 +21,11 @@
   "subject": "Collect 18 measured disc presets from upstream contributions"
  },
  "OpenMontageInc/OpenMontage": {
-  "commit_date": "2026-12-08",
+  "commit_date": "2026-12-09",
   "release": null,
   "release_date": null,
-  "sha": "4b5c6d96a37d0e271737e51ba7e1ec4627eb5957",
-  "subject": "fix(video): import Any in hunyuan_video (#997)"
+  "sha": "d56b9ab8d55af571f53b13f74257dd8e2929bc74",
+  "subject": "fix(math_animate): allowlist imports and block module intern…"
  },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
@@ -63,17 +63,17 @@
   "subject": "Update claude-api skill: harness audit, vision, and SDK exam…"
  },
  "cathrynlavery/diagram-design": {
+  "commit_date": "2026-12-10",
+  "release": null,
+  "release_date": null,
+  "sha": "1e951baf412f26c7acc8113fb9eff60fea491b48",
+  "subject": "chore(release): bump plugin manifests to 2.6.217"
+ },
+ "chan808yuen/ai-tool-library": {
   "commit_date": "2026-12-09",
   "release": null,
   "release_date": null,
-  "sha": "c3865e1ff9fad11172e1fc3316ce6b30112c878e",
-  "subject": "chore(release): bump plugin manifests to 2.6.214"
- },
- "chan808yuen/ai-tool-library": {
-  "commit_date": "2026-12-08",
-  "release": null,
-  "release_date": null,
-  "sha": "e7635bbab5c579ea04b9125c1b74d8a43a95db54",
+  "sha": "9dbc990a7d8346daa4b76cf52823d54ea139a87e",
   "subject": "更新名冊：自動檢查記入新更新"
  },
  "chan808yuen/design-library": {
@@ -84,11 +84,11 @@
   "subject": "新增 check-upstream 工作流（每日自動檢查上游品牌清單）"
  },
  "cloudflare/security-audit-skill": {
-  "commit_date": "2026-09-14",
+  "commit_date": "2026-12-09",
   "release": null,
   "release_date": null,
-  "sha": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
-  "subject": "Clarify guidance and full audit modes"
+  "sha": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
+  "subject": "Tests: use an empty git config file instead of os.devNull"
  },
  "getzep/graphiti": {
   "commit_date": "2026-12-08",
@@ -98,11 +98,11 @@
   "subject": "Release Graphiti 1.0.0rc1: merge release/v1.0.0 into main (#…"
  },
  "google/skills": {
-  "commit_date": "2026-12-09",
+  "commit_date": "2026-12-10",
   "release": null,
   "release_date": null,
-  "sha": "9882a4e7a2ca7283e4208465b48f6016e104afe4",
-  "subject": "Align `google-cloud-networking-observability` (`v1.0.19`) re…"
+  "sha": "a801ec6c56435a667ef5bba7d505ca44240bc071",
+  "subject": "Align secops-cases and secops-triage remote MCP alert and ca…"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -133,11 +133,11 @@
   "subject": "grilling: done means every fact looked up (#1574)"
  },
  "microsoft/graphrag": {
-  "commit_date": "2026-11-30",
+  "commit_date": "2026-12-10",
   "release": "v3.3.0",
   "release_date": "2026-10-08",
-  "sha": "ad2c4f33cbb2c4b981bab7c0be23613c339b7d13",
-  "subject": "feat: Add Copilot chat and embeddings via LiteLLM (#2634)"
+  "sha": "51363e0f7f32c0ae74d2c0e3d84f40c08676541d",
+  "subject": "fix accesibility issue (#2663)"
  },
  "microsoft/markitdown": {
   "commit_date": "2026-12-03",
@@ -147,11 +147,11 @@
   "subject": "Bumped the mcp version. (#2958)"
  },
  "microsoft/playwright": {
-  "commit_date": "2026-12-09",
+  "commit_date": "2026-12-10",
   "release": "v1.65.2",
   "release_date": "2026-12-01",
-  "sha": "29b1028174c0ccb9654d2353504b0bf101b4e871",
-  "subject": "feat(firefox): roll to r1586 (#44632)"
+  "sha": "1ae6ed1bd1fd83d54a8b39f1b9a37447871f91a2",
+  "subject": "fix(mcp): navigate when a dialog or a file chooser is open (…"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
@@ -196,11 +196,11 @@
   "subject": "chore(mcp): Pin and lock cognee 1.6.12 in cognee-mcp (#7038)"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-09",
+  "commit_date": "2026-12-10",
   "release": null,
   "release_date": null,
-  "sha": "b3d4b4a9e021e16c183904df3de4367925f99e47",
-  "subject": "Merge pull request #1002 from tradermonty/fix/969-screeners-…"
+  "sha": "887c326b6b2a1c128cd84934d252746402bddec2",
+  "subject": "Merge pull request #1013 from tradermonty/codex/issue1008-th…"
  },
  "yt-dlp/yt-dlp": {
   "commit_date": "2026-12-09",
