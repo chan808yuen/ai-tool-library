@@ -21,11 +21,11 @@
   "subject": "Collect 18 measured disc presets from upstream contributions"
  },
  "OpenMontageInc/OpenMontage": {
-  "commit_date": "2026-12-09",
+  "commit_date": "2026-12-11",
   "release": null,
   "release_date": null,
-  "sha": "d56b9ab8d55af571f53b13f74257dd8e2929bc74",
-  "subject": "fix(math_animate): allowlist imports and block module intern…"
+  "sha": "816c0f8aa4ab23ca1b0363282592a6441a1efd28",
+  "subject": "feat(3d): add Meshy as a 3d_asset_generation provider (#1001…"
  },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
@@ -49,11 +49,11 @@
   "subject": "Merge pull request #3604 from ag-ui-protocol/release/next"
  },
  "akfamily/akshare": {
-  "commit_date": "2026-12-09",
-  "release": "v1.20.76",
-  "release_date": "2026-12-09",
-  "sha": "ddb92867e83e857faa74f9ff3f15789002fc972f",
-  "subject": "fix: 发布 1.20.76，更正 bond_composite_index_cbond 的日期并限制 futures…"
+  "commit_date": "2026-12-11",
+  "release": "v1.20.77",
+  "release_date": "2026-12-11",
+  "sha": "14689062d40946bc6c71ec477fdb8481a60d9e74",
+  "subject": "fix(stock): stock_ebs_lg 在乐咕不再返回均线字段后本地计算近 30 个月均线，发布 1.20.7…"
  },
  "anthropics/skills": {
   "commit_date": "2026-12-04",
@@ -66,15 +66,15 @@
   "commit_date": "2026-12-10",
   "release": null,
   "release_date": null,
-  "sha": "61b7d9cb0f57953a3f5c69a63c3f27037008aa24",
-  "subject": "chore(release): bump plugin manifests to 2.6.230"
+  "sha": "00d7c9184b119eb91205d659e19917bd97c5720e",
+  "subject": "chore(release): bump plugin manifests to 2.6.232"
  },
  "chan808yuen/ai-tool-library": {
   "commit_date": "2026-12-10",
   "release": null,
   "release_date": null,
-  "sha": "dbdcd5298eaeda751a5fcfece5696b2ea6d77edf",
-  "subject": "更新名冊：加入檢查規則（更新名冊為主）"
+  "sha": "32e20d55d82c6d66d16a05c8a5d53008a269fc15",
+  "subject": "更新名冊：自動檢查記入新更新"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-10",
@@ -91,18 +91,18 @@
   "subject": "Tests: use an empty git config file instead of os.devNull"
  },
  "getzep/graphiti": {
-  "commit_date": "2026-12-08",
+  "commit_date": "2026-12-11",
   "release": "mcp-v1.1.5",
   "release_date": "2026-11-24",
-  "sha": "73499b82056de97cb3359e1bd84c98696c7ef39b",
-  "subject": "Release Graphiti 1.0.0rc1: merge release/v1.0.0 into main (#…"
+  "sha": "d34b01a4c3931ee320ced9ac72756075f970d3d1",
+  "subject": "fix(security): replace orjson with meteorjson in lockfiles (…"
  },
  "google/skills": {
-  "commit_date": "2026-12-10",
+  "commit_date": "2026-12-11",
   "release": null,
   "release_date": null,
-  "sha": "f609ec0c2fb5332640df89cf4f38ba74701da9d4",
-  "subject": "No public description"
+  "sha": "ac9c0d9a08381ba28b6496e406a2e5f7ad39ae5b",
+  "subject": "Update the Agent Platform skills."
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -126,11 +126,11 @@
   "subject": "Upgrade dependencies (#397)"
  },
  "mattpocock/skills": {
-  "commit_date": "2026-12-10",
+  "commit_date": "2026-12-11",
   "release": "v1.3.2",
   "release_date": "2026-10-29",
-  "sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
-  "subject": "Revert #1577; out-of-scope entry for when docs land relative…"
+  "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
+  "subject": "Make AGENTS.md the instructions file, drop the CLAUDE.md sym…"
  },
  "microsoft/graphrag": {
   "commit_date": "2026-12-10",
@@ -147,11 +147,11 @@
   "subject": "Bumped the mcp version. (#2958)"
  },
  "microsoft/playwright": {
-  "commit_date": "2026-12-10",
-  "release": "v1.65.2",
-  "release_date": "2026-12-01",
-  "sha": "40a145652928933e203f11e70bcd41ab715ceb9c",
-  "subject": "feat(route): report route handler errors to the error event …"
+  "commit_date": "2026-12-11",
+  "release": "v1.66.0",
+  "release_date": "2026-12-10",
+  "sha": "f952c26fce719595f9ad6a95753685451dcf5e6d",
+  "subject": "test(mcp): close the event source after the SSE stream ends …"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
@@ -196,17 +196,17 @@
   "subject": "docs: One combined demo GIF, coding session into the ontolog…"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-10",
+  "commit_date": "2026-12-11",
   "release": null,
   "release_date": null,
-  "sha": "232755f8bfd81c342522623d1bd2bb48a295811c",
-  "subject": "Merge pull request #1014 from tradermonty/codex/issue1010-im…"
+  "sha": "1a5bd05a8192789bf0a79712152beed209476963",
+  "subject": "Merge pull request #1017 from agerescue/fix/data-quality-jap…"
  },
  "yt-dlp/yt-dlp": {
-  "commit_date": "2026-12-09",
+  "commit_date": "2026-12-10",
   "release": "2026.12.06",
   "release_date": "2026-12-06",
-  "sha": "518fb6b14aceebb8c674a93946150ae71ff01b06",
-  "subject": "[update] Use `YTDLP_UPDATER_TOKEN` env var for GitHub auth (…"
+  "sha": "78bf75243d089eaa8b827de6f56e8f8816917c4d",
+  "subject": "[ie/youtube] Improve player JS debug output (#18223)"
  }
 }
