@@ -20,6 +20,13 @@
   "sha": "8c29ae93d5a6785f5a754b7e3d4491d6cc2e4e1b",
   "subject": "Collect 18 measured disc presets from upstream contributions"
  },
+ "KKKKhazix/khazix-skills": {
+  "commit_date": "2026-12-09",
+  "release": "v1.4.3",
+  "release_date": "2026-12-09",
+  "sha": "d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+  "subject": "润色中英文首页文案并将维护说明移至页尾 (#93)"
+ },
  "OpenMontageInc/OpenMontage": {
   "commit_date": "2026-12-11",
   "release": null,
@@ -35,25 +42,25 @@
   "subject": "Merge pull request #9 from Wangdev0/project-templates"
  },
  "ZhuLinsen/daily_stock_analysis": {
-  "commit_date": "2026-12-09",
+  "commit_date": "2026-12-12",
   "release": "v3.36.0",
   "release_date": "2026-12-06",
-  "sha": "3bf82d42e494e0a52aeadf400747746a4e947c97",
-  "subject": "fix: 区分资金流取数失败、当前源未启用与标的覆盖限制 (#2800)"
+  "sha": "89c1c584c3cf06d37a2715cacfe222268346f418",
+  "subject": "fix: keep email reports legible in dark mode and compact Pus…"
  },
  "ag-ui-protocol/ag-ui": {
-  "commit_date": "2026-12-08",
+  "commit_date": "2026-12-12",
   "release": "release/2026-12-08",
   "release_date": "2026-12-08",
-  "sha": "e7a89e1d02d1c4986125d56321c8984b70986b08",
-  "subject": "Merge pull request #3604 from ag-ui-protocol/release/next"
+  "sha": "a22e1f3e0e8518701f8c40fe9c6e2494433ef021",
+  "subject": "docs: open.bot links to home, whole banner clickable and lar…"
  },
  "akfamily/akshare": {
-  "commit_date": "2026-12-11",
-  "release": "v1.20.77",
-  "release_date": "2026-12-11",
-  "sha": "14689062d40946bc6c71ec477fdb8481a60d9e74",
-  "subject": "fix(stock): stock_ebs_lg 在乐咕不再返回均线字段后本地计算近 30 个月均线，发布 1.20.7…"
+  "commit_date": "2026-12-12",
+  "release": "v1.20.78",
+  "release_date": "2026-12-12",
+  "sha": "59d6666ce4c271f904b84667b2c8905f239b6e56",
+  "subject": "fix: 上游出错或分页受限时不再返回残缺或重复的数据，发布 1.20.78"
  },
  "anthropics/skills": {
   "commit_date": "2026-12-04",
@@ -63,18 +70,18 @@
   "subject": "Update claude-api skill: harness audit, vision, and SDK exam…"
  },
  "cathrynlavery/diagram-design": {
-  "commit_date": "2026-12-10",
+  "commit_date": "2026-12-12",
   "release": null,
   "release_date": null,
-  "sha": "00d7c9184b119eb91205d659e19917bd97c5720e",
-  "subject": "chore(release): bump plugin manifests to 2.6.232"
+  "sha": "bba7a08388a2a9f41c1922435d8e54347dd13c4f",
+  "subject": "chore(release): bump plugin manifests to 2.6.239"
  },
  "chan808yuen/ai-tool-library": {
-  "commit_date": "2026-12-10",
+  "commit_date": "2026-12-12",
   "release": null,
   "release_date": null,
-  "sha": "32e20d55d82c6d66d16a05c8a5d53008a269fc15",
-  "subject": "更新名冊：自動檢查記入新更新"
+  "sha": "ea0fe032b94face5c0c869d17a5fc83910b58723",
+  "subject": "名冊：khazix-skills 入收藏（已裝 neat-freak）、worldmonitor 入參考"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-10",
@@ -101,8 +108,8 @@
   "commit_date": "2026-12-11",
   "release": null,
   "release_date": null,
-  "sha": "ac9c0d9a08381ba28b6496e406a2e5f7ad39ae5b",
-  "subject": "Update the Agent Platform skills."
+  "sha": "28e9c53a55d63aba90db1b675ed06f24278a6455",
+  "subject": "Exclude deprecated Hidden skills from index.json."
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -112,11 +119,18 @@
   "subject": "Update CONTRIBUTING.md"
  },
  "kajisho5/ffmpeg-skill": {
-  "commit_date": "2026-12-10",
+  "commit_date": "2026-12-12",
   "release": "v4.40.16",
   "release_date": "2026-12-10",
-  "sha": "b94e605d6ed5deb0d89113c92dad1248013f6793",
-  "subject": "chore(release): bump version to 4.40.16 [skip ci]"
+  "sha": "041d3f3a8ef97c76a248ea68db72eff2271f3cf9",
+  "subject": "chore(deps): bump actions/setup-node from 7.1.0 to 7.2.0 (#8…"
+ },
+ "koala73/worldmonitor": {
+  "commit_date": "2026-12-12",
+  "release": "v2.11.11",
+  "release_date": "2026-12-07",
+  "sha": "4c15ee7525ee5eb0e5f3fd49b4a1eee1f39cc4d1",
+  "subject": "fix(news): turn the digest feed-cache MGET prefetch off by d…"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-12-10",
@@ -126,11 +140,11 @@
   "subject": "Upgrade dependencies (#397)"
  },
  "mattpocock/skills": {
-  "commit_date": "2026-12-11",
+  "commit_date": "2026-12-12",
   "release": "v1.3.2",
   "release_date": "2026-10-29",
-  "sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
-  "subject": "Make AGENTS.md the instructions file, drop the CLAUDE.md sym…"
+  "sha": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+  "subject": "wayfinder: add resolved decisions under the Decisions so far…"
  },
  "microsoft/graphrag": {
   "commit_date": "2026-12-10",
@@ -147,11 +161,11 @@
   "subject": "Bumped the mcp version. (#2958)"
  },
  "microsoft/playwright": {
-  "commit_date": "2026-12-11",
+  "commit_date": "2026-12-12",
   "release": "v1.66.0",
   "release_date": "2026-12-10",
-  "sha": "f952c26fce719595f9ad6a95753685451dcf5e6d",
-  "subject": "test(mcp): close the event source after the SSE stream ends …"
+  "sha": "dcbcc870499b8c4f05da35d9a52cc9c930cc5b7a",
+  "subject": "fix(input): dispose internal file upload handles (#44710)"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
@@ -196,17 +210,17 @@
   "subject": "docs: One combined demo GIF, coding session into the ontolog…"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-11",
+  "commit_date": "2026-12-12",
   "release": null,
   "release_date": null,
-  "sha": "1a5bd05a8192789bf0a79712152beed209476963",
-  "subject": "Merge pull request #1017 from agerescue/fix/data-quality-jap…"
+  "sha": "e7ef57c9f1a2e1fe252db2199de94f43701fcfee",
+  "subject": "Merge pull request #1025 from tradermonty/fix/ftd-snapshot-c…"
  },
  "yt-dlp/yt-dlp": {
-  "commit_date": "2026-12-10",
+  "commit_date": "2026-12-12",
   "release": "2026.12.06",
   "release_date": "2026-12-06",
-  "sha": "78bf75243d089eaa8b827de6f56e8f8816917c4d",
-  "subject": "[ie/youtube] Improve player JS debug output (#18223)"
+  "sha": "232f3b1321b3b92f493940593e25cb40efa48f82",
+  "subject": "[utils] `limit_length`: Improve & allow partial application …"
  }
 }
