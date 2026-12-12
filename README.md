@@ -7,6 +7,7 @@
 - security-audit-skill：https://github.com/cloudflare/security-audit-skill
 - sherlock：https://github.com/sherlock-project/sherlock
 - mattpocock/skills：https://github.com/mattpocock/skills
+- khazix-skills：https://github.com/KKKKhazix/khazix-skills
 - ffmpeg-skill：https://github.com/kajisho5/ffmpeg-skill
 - yfinance：https://github.com/ranaroussi/yfinance
 - akshare：https://github.com/akfamily/akshare
