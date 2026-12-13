@@ -14,11 +14,18 @@
   "subject": "README: add CARS to See also"
  },
  "JiaFeiMiao-K-Cat/DiscImageStudio": {
-  "commit_date": "2026-12-07",
+  "commit_date": "2026-12-13",
   "release": "v1.8.0",
   "release_date": "2026-12-01",
-  "sha": "8c29ae93d5a6785f5a754b7e3d4491d6cc2e4e1b",
-  "subject": "Collect 18 measured disc presets from upstream contributions"
+  "sha": "fd37d790200761c20716bc5bf934b5c44a17a625",
+  "subject": "Handle extra DVD-R capacity and CD lead-out differences in c…"
+ },
+ "Jonnyhlkw/muse-xkit": {
+  "commit_date": "2026-12-13",
+  "release": null,
+  "release_date": null,
+  "sha": "7d7e234bcf781846d604af2feed11ed0f320a93a",
+  "subject": "Merge pull request #4 from hzhaoy/fix/scrape-repost-marking-…"
  },
  "KKKKhazix/khazix-skills": {
   "commit_date": "2026-12-09",
@@ -42,18 +49,18 @@
   "subject": "Merge pull request #9 from Wangdev0/project-templates"
  },
  "ZhuLinsen/daily_stock_analysis": {
-  "commit_date": "2026-12-12",
+  "commit_date": "2026-12-13",
   "release": "v3.36.0",
   "release_date": "2026-12-06",
-  "sha": "89c1c584c3cf06d37a2715cacfe222268346f418",
-  "subject": "fix: keep email reports legible in dark mode and compact Pus…"
+  "sha": "c3baa0690c4043e7ce240bda608554fa1d10d58c",
+  "subject": "feat: track agent tool data quality and bound retries (#2833…"
  },
  "ag-ui-protocol/ag-ui": {
-  "commit_date": "2026-12-12",
+  "commit_date": "2026-12-13",
   "release": "release/2026-12-08",
   "release_date": "2026-12-08",
-  "sha": "a22e1f3e0e8518701f8c40fe9c6e2494433ef021",
-  "subject": "docs: open.bot links to home, whole banner clickable and lar…"
+  "sha": "74560babde4db3e801065688e92d1469ce5a8ea1",
+  "subject": "OpenBot: live GitHub stars in the banner, one Explore OpenBo…"
  },
  "akfamily/akshare": {
   "commit_date": "2026-12-12",
@@ -70,18 +77,18 @@
   "subject": "Update claude-api skill: harness audit, vision, and SDK exam…"
  },
  "cathrynlavery/diagram-design": {
-  "commit_date": "2026-12-12",
+  "commit_date": "2026-12-13",
   "release": null,
   "release_date": null,
-  "sha": "bba7a08388a2a9f41c1922435d8e54347dd13c4f",
-  "subject": "chore(release): bump plugin manifests to 2.6.239"
+  "sha": "d6783b4a0ea703f0b8f67df3c0295b6bd0fc49a8",
+  "subject": "chore(release): bump plugin manifests to 2.6.246"
  },
  "chan808yuen/ai-tool-library": {
-  "commit_date": "2026-12-12",
+  "commit_date": "2026-12-13",
   "release": null,
   "release_date": null,
-  "sha": "ea0fe032b94face5c0c869d17a5fc83910b58723",
-  "subject": "名冊：khazix-skills 入收藏（已裝 neat-freak）、worldmonitor 入參考"
+  "sha": "ae24a49970ae6d489fd3d647a516a883d02ca5ff",
+  "subject": "收藏名冊加入 muse-xkit（免費免登入讀取 X 工具，已安裝驗證）；分類附錄同步更新"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-10",
@@ -105,11 +112,11 @@
   "subject": "fix(security): replace orjson with meteorjson in lockfiles (…"
  },
  "google/skills": {
-  "commit_date": "2026-12-11",
+  "commit_date": "2026-12-13",
   "release": null,
   "release_date": null,
-  "sha": "28e9c53a55d63aba90db1b675ed06f24278a6455",
-  "subject": "Exclude deprecated Hidden skills from index.json."
+  "sha": "d5ed5688df08e230961657a6d1886e1df2f1d8ff",
+  "subject": "Update agent-platform-troubleshooting and agent-platform-arc…"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -126,11 +133,11 @@
   "subject": "chore(deps): bump actions/setup-node from 7.1.0 to 7.2.0 (#8…"
  },
  "koala73/worldmonitor": {
-  "commit_date": "2026-12-12",
+  "commit_date": "2026-12-13",
   "release": "v2.11.11",
   "release_date": "2026-12-07",
-  "sha": "4c15ee7525ee5eb0e5f3fd49b4a1eee1f39cc4d1",
-  "subject": "fix(news): turn the digest feed-cache MGET prefetch off by d…"
+  "sha": "ded9cb5ee7c0d8ece19c5d85a054b797f5f96754",
+  "subject": "fix(navigation): record a blocked new tab as a breadcrumb, n…"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-12-10",
@@ -140,11 +147,11 @@
   "subject": "Upgrade dependencies (#397)"
  },
  "mattpocock/skills": {
-  "commit_date": "2026-12-12",
+  "commit_date": "2026-12-13",
   "release": "v1.3.2",
   "release_date": "2026-10-29",
-  "sha": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
-  "subject": "wayfinder: add resolved decisions under the Decisions so far…"
+  "sha": "7dd7987c1ed67ba8703b93955830fc755546ec21",
+  "subject": "README: install one skill at a pinned commit (#1589)"
  },
  "microsoft/graphrag": {
   "commit_date": "2026-12-10",
@@ -210,17 +217,17 @@
   "subject": "docs: One combined demo GIF, coding session into the ontolog…"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-12",
+  "commit_date": "2026-12-13",
   "release": null,
   "release_date": null,
-  "sha": "e7ef57c9f1a2e1fe252db2199de94f43701fcfee",
-  "subject": "Merge pull request #1025 from tradermonty/fix/ftd-snapshot-c…"
+  "sha": "60eebfb7322648413b850d28ba223511ce2936ad",
+  "subject": "Merge pull request #1038 from tradermonty/feat/breakout-brea…"
  },
  "yt-dlp/yt-dlp": {
-  "commit_date": "2026-12-12",
-  "release": "2026.12.06",
-  "release_date": "2026-12-06",
-  "sha": "232f3b1321b3b92f493940593e25cb40efa48f82",
-  "subject": "[utils] `limit_length`: Improve & allow partial application …"
+  "commit_date": "2026-12-13",
+  "release": "2026.12.12",
+  "release_date": "2026-12-13",
+  "sha": "95d5e79d220e0dfcdedca60c2750b25dc63e7233",
+  "subject": "[ie/naver] Rework extractor (#18229)"
  }
 }
