@@ -15,3 +15,4 @@
 - yt-dlp：https://github.com/yt-dlp/yt-dlp
 - markitdown：https://github.com/microsoft/markitdown
 - ebti：https://github.com/Wangdev0/ebti
+- muse-xkit：https://github.com/Jonnyhlkw/muse-xkit
