@@ -1,10 +1,10 @@
 {
  "D4Vinci/Scrapling": {
-  "commit_date": "2026-12-08",
-  "release": "v0.5.3",
-  "release_date": "2026-12-06",
-  "sha": "d36a41dcd85902b546d896a5497804ee33f1ff8f",
-  "subject": "docs: remove a sponsor"
+  "commit_date": "2026-12-13",
+  "release": "v0.5.4",
+  "release_date": "2026-12-13",
+  "sha": "47eb841fe5c8873d629f9dc5b5a09dddedc0f259",
+  "subject": "v0.5.4 (#621)"
  },
  "Halfofthesky/logic-reasoning-skills": {
   "commit_date": "2026-11-26",
@@ -21,11 +21,11 @@
   "subject": "Handle extra DVD-R capacity and CD lead-out differences in c…"
  },
  "Jonnyhlkw/muse-xkit": {
-  "commit_date": "2026-12-13",
-  "release": null,
-  "release_date": null,
-  "sha": "7d7e234bcf781846d604af2feed11ed0f320a93a",
-  "subject": "Merge pull request #4 from hzhaoy/fix/scrape-repost-marking-…"
+  "commit_date": "2026-12-14",
+  "release": "v2.9.1",
+  "release_date": "2026-12-14",
+  "sha": "61d4a4b812e82422567a9c8662be8ae6f98fa61c",
+  "subject": "Merge PR #11: strip semicolon separated secrets from externa…"
  },
  "KKKKhazix/khazix-skills": {
   "commit_date": "2026-12-09",
@@ -35,11 +35,11 @@
   "subject": "润色中英文首页文案并将维护说明移至页尾 (#93)"
  },
  "OpenMontageInc/OpenMontage": {
-  "commit_date": "2026-12-11",
+  "commit_date": "2026-12-14",
   "release": null,
   "release_date": null,
-  "sha": "816c0f8aa4ab23ca1b0363282592a6441a1efd28",
-  "subject": "feat(3d): add Meshy as a 3d_asset_generation provider (#1001…"
+  "sha": "7bf42097ba451dcb87fda1cf70040ebbbf11318a",
+  "subject": "docs: introduce Studio and showcase 36 video examples in fou…"
  },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
@@ -56,11 +56,11 @@
   "subject": "feat: track agent tool data quality and bound retries (#2833…"
  },
  "ag-ui-protocol/ag-ui": {
-  "commit_date": "2026-12-13",
+  "commit_date": "2026-12-14",
   "release": "release/2026-12-08",
   "release_date": "2026-12-08",
-  "sha": "74560babde4db3e801065688e92d1469ce5a8ea1",
-  "subject": "OpenBot: live GitHub stars in the banner, one Explore OpenBo…"
+  "sha": "0d1711475ec068a20747ef459eefb15f3cc803c4",
+  "subject": "Merge pull request #3654 from ag-ui-protocol/contextablemark…"
  },
  "akfamily/akshare": {
   "commit_date": "2026-12-12",
@@ -77,18 +77,18 @@
   "subject": "Update claude-api skill: harness audit, vision, and SDK exam…"
  },
  "cathrynlavery/diagram-design": {
-  "commit_date": "2026-12-13",
+  "commit_date": "2026-12-14",
   "release": null,
   "release_date": null,
-  "sha": "d6783b4a0ea703f0b8f67df3c0295b6bd0fc49a8",
-  "subject": "chore(release): bump plugin manifests to 2.6.246"
+  "sha": "649625125295c9befca4151a6c06838d2f735fd4",
+  "subject": "chore(release): bump plugin manifests to 2.6.259"
  },
  "chan808yuen/ai-tool-library": {
   "commit_date": "2026-12-13",
   "release": null,
   "release_date": null,
-  "sha": "ae24a49970ae6d489fd3d647a516a883d02ca5ff",
-  "subject": "收藏名冊加入 muse-xkit（免費免登入讀取 X 工具，已安裝驗證）；分類附錄同步更新"
+  "sha": "130d8b6acaa63dfed5d0bc18affcaca17bedec04",
+  "subject": "更新名冊：自動檢查記入新更新"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-10",
@@ -98,11 +98,11 @@
   "subject": "加入 MIT LICENSE（與上游一致）"
  },
  "cloudflare/security-audit-skill": {
-  "commit_date": "2026-12-09",
+  "commit_date": "2026-12-14",
   "release": null,
   "release_date": null,
-  "sha": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
-  "subject": "Tests: use an empty git config file instead of os.devNull"
+  "sha": "5852f9472931da430a06727b7943f26ac39fb08a",
+  "subject": "Merge pull request #225 from cloudflare/integration-12"
  },
  "getzep/graphiti": {
   "commit_date": "2026-12-11",
@@ -112,11 +112,11 @@
   "subject": "fix(security): replace orjson with meteorjson in lockfiles (…"
  },
  "google/skills": {
-  "commit_date": "2026-12-13",
+  "commit_date": "2026-12-14",
   "release": null,
   "release_date": null,
-  "sha": "d5ed5688df08e230961657a6d1886e1df2f1d8ff",
-  "subject": "Update agent-platform-troubleshooting and agent-platform-arc…"
+  "sha": "334bbd233fee07820e74ab1ecee09aafc0b17ec2",
+  "subject": "Shorten spanner-graph-schema-best-practices SKILL.md from 52…"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -133,11 +133,11 @@
   "subject": "chore(deps): bump actions/setup-node from 7.1.0 to 7.2.0 (#8…"
  },
  "koala73/worldmonitor": {
-  "commit_date": "2026-12-13",
+  "commit_date": "2026-12-14",
   "release": "v2.11.11",
   "release_date": "2026-12-07",
-  "sha": "ded9cb5ee7c0d8ece19c5d85a054b797f5f96754",
-  "subject": "fix(navigation): record a blocked new tab as a breadcrumb, n…"
+  "sha": "6b6fe4b2376bc4239e43bb2842684b31a6e89e98",
+  "subject": "perf(news): reduce Upstash bandwidth with opt-in RSS cache c…"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-12-10",
@@ -147,32 +147,32 @@
   "subject": "Upgrade dependencies (#397)"
  },
  "mattpocock/skills": {
-  "commit_date": "2026-12-13",
+  "commit_date": "2026-12-14",
   "release": "v1.3.2",
   "release_date": "2026-10-29",
-  "sha": "7dd7987c1ed67ba8703b93955830fc755546ec21",
-  "subject": "README: install one skill at a pinned commit (#1589)"
+  "sha": "665a2d04a818b88e57e5f535f958794134857c25",
+  "subject": "code-review: drop the 400-word cap on sub-agent reports (#16…"
  },
  "microsoft/graphrag": {
-  "commit_date": "2026-12-10",
+  "commit_date": "2026-12-14",
   "release": "v3.3.0",
   "release_date": "2026-10-08",
-  "sha": "51363e0f7f32c0ae74d2c0e3d84f40c08676541d",
-  "subject": "fix accesibility issue (#2663)"
+  "sha": "9f837908c0cac04e3673f52db5f64800ac1cadb9",
+  "subject": "Fix accesbility bug (#2666)"
  },
  "microsoft/markitdown": {
-  "commit_date": "2026-12-03",
+  "commit_date": "2026-12-14",
   "release": "v0.1.10",
   "release_date": "2026-12-03",
-  "sha": "06dd724d5ea980f03a25de87a02f5d25c68addd3",
-  "subject": "Bumped the mcp version. (#2958)"
+  "sha": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+  "subject": "Have the omath code use defusedxml. (#3056)"
  },
  "microsoft/playwright": {
-  "commit_date": "2026-12-12",
+  "commit_date": "2026-12-14",
   "release": "v1.66.0",
   "release_date": "2026-12-10",
-  "sha": "dcbcc870499b8c4f05da35d9a52cc9c930cc5b7a",
-  "subject": "fix(input): dispose internal file upload handles (#44710)"
+  "sha": "5b2e4316f09a0dd4f2284ada2fbbbdd5eac1efb2",
+  "subject": "feat(webkit): accept WebKit settings at launch (#44502)"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
@@ -182,11 +182,11 @@
   "subject": "Staging code to main (#1649)"
  },
  "obsidianmd/obsidian-skills": {
-  "commit_date": "2026-11-26",
-  "release": "1.2.3",
-  "release_date": "2026-11-25",
-  "sha": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
-  "subject": "README: Link the Hermes Marketplace"
+  "commit_date": "2026-12-14",
+  "release": "1.2.4",
+  "release_date": "2026-12-14",
+  "sha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+  "subject": "README: Add OpenClaw to the plugin README"
  },
  "ranaroussi/yfinance": {
   "commit_date": "2026-11-28",
@@ -210,24 +210,24 @@
   "subject": "Fix Python 3.9 compatibility for PEP 604 union annotations (…"
  },
  "topoteretes/cognee": {
-  "commit_date": "2026-12-10",
-  "release": "v1.6.12",
-  "release_date": "2026-12-04",
-  "sha": "21d8e0fc61713c499afe37b37310a8527a9de000",
-  "subject": "docs: One combined demo GIF, coding session into the ontolog…"
+  "commit_date": "2026-12-14",
+  "release": "v1.6.13",
+  "release_date": "2026-12-13",
+  "sha": "7b4d03450ac09b0fbeafca5c0b58eef668a3b3c4",
+  "subject": "chore(mcp): Pin and lock cognee 1.6.13 in cognee-mcp 0.5.13 …"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-13",
+  "commit_date": "2026-12-14",
   "release": null,
   "release_date": null,
-  "sha": "60eebfb7322648413b850d28ba223511ce2936ad",
-  "subject": "Merge pull request #1038 from tradermonty/feat/breakout-brea…"
+  "sha": "0188aee20f7248042e10a2cd6200aac7c5859389",
+  "subject": "Merge pull request #1048 from tradermonty/codex/1030-event-e…"
  },
  "yt-dlp/yt-dlp": {
   "commit_date": "2026-12-13",
   "release": "2026.12.12",
   "release_date": "2026-12-13",
-  "sha": "95d5e79d220e0dfcdedca60c2750b25dc63e7233",
-  "subject": "[ie/naver] Rework extractor (#18229)"
+  "sha": "66f1f42f88c01399e4e80b415210c89b40ecd2a3",
+  "subject": "[ie/svt:play] Fix extaction for several URL types (#18261)"
  }
 }
