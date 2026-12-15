@@ -1,4 +1,11 @@
 {
+ "AlexsJones/llmfit": {
+  "commit_date": "2026-12-15",
+  "release": "v1.1.26",
+  "release_date": "2026-12-14",
+  "sha": "469c528e5c3fa78cdcb43e2b93fcb39231f84648",
+  "subject": "test(scraper): guard published checkpoints against GGUF sour…"
+ },
  "D4Vinci/Scrapling": {
   "commit_date": "2026-12-13",
   "release": "v0.5.4",
@@ -14,11 +21,11 @@
   "subject": "README: add CARS to See also"
  },
  "JiaFeiMiao-K-Cat/DiscImageStudio": {
-  "commit_date": "2026-12-13",
+  "commit_date": "2026-12-15",
   "release": "v1.8.0",
   "release_date": "2026-12-01",
-  "sha": "fd37d790200761c20716bc5bf934b5c44a17a625",
-  "subject": "Handle extra DVD-R capacity and CD lead-out differences in c…"
+  "sha": "eb94ec3dbe450a508c10d270aa8620b10c0ade85",
+  "subject": "Merge pull request #440 from 0xSelenicDove/fix/burn-empty-dr…"
  },
  "Jonnyhlkw/muse-xkit": {
   "commit_date": "2026-12-14",
@@ -35,11 +42,11 @@
   "subject": "润色中英文首页文案并将维护说明移至页尾 (#93)"
  },
  "OpenMontageInc/OpenMontage": {
-  "commit_date": "2026-12-14",
+  "commit_date": "2026-12-15",
   "release": null,
   "release_date": null,
-  "sha": "7bf42097ba451dcb87fda1cf70040ebbbf11318a",
-  "subject": "docs: introduce Studio and showcase 36 video examples in fou…"
+  "sha": "5e978c76d30dd8f209f27ef332be02099ec2807e",
+  "subject": "fix(audio_mixer): full_mix target_duration no longer truncat…"
  },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
@@ -56,11 +63,11 @@
   "subject": "feat: track agent tool data quality and bound retries (#2833…"
  },
  "ag-ui-protocol/ag-ui": {
-  "commit_date": "2026-12-14",
-  "release": "release/2026-12-08",
-  "release_date": "2026-12-08",
-  "sha": "0d1711475ec068a20747ef459eefb15f3cc803c4",
-  "subject": "Merge pull request #3654 from ag-ui-protocol/contextablemark…"
+  "commit_date": "2026-12-15",
+  "release": "release/2026-12-15",
+  "release_date": "2026-12-15",
+  "sha": "2ec31c15583f81bf6186c7ba77084b4cf07b9d32",
+  "subject": "Merge pull request #3666 from ag-ui-protocol/release/next"
  },
  "akfamily/akshare": {
   "commit_date": "2026-12-12",
@@ -77,18 +84,18 @@
   "subject": "Update claude-api skill: harness audit, vision, and SDK exam…"
  },
  "cathrynlavery/diagram-design": {
-  "commit_date": "2026-12-14",
+  "commit_date": "2026-12-15",
   "release": null,
   "release_date": null,
-  "sha": "649625125295c9befca4151a6c06838d2f735fd4",
-  "subject": "chore(release): bump plugin manifests to 2.6.259"
+  "sha": "de65df93298ae057446491e933480572ed855ee5",
+  "subject": "chore(release): bump plugin manifests to 2.6.260"
  },
  "chan808yuen/ai-tool-library": {
-  "commit_date": "2026-12-13",
+  "commit_date": "2026-12-15",
   "release": null,
   "release_date": null,
-  "sha": "130d8b6acaa63dfed5d0bc18affcaca17bedec04",
-  "subject": "更新名冊：自動檢查記入新更新"
+  "sha": "ce1f71662043d1a0419739475398c71bca4bf0e2",
+  "subject": "收藏名冊加入 llmfit（按硬件判斷本地模型能否運行，已安裝驗證）；分類附錄同步更新"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-10",
@@ -98,25 +105,25 @@
   "subject": "加入 MIT LICENSE（與上游一致）"
  },
  "cloudflare/security-audit-skill": {
-  "commit_date": "2026-12-14",
+  "commit_date": "2026-12-15",
   "release": null,
   "release_date": null,
-  "sha": "5852f9472931da430a06727b7943f26ac39fb08a",
-  "subject": "Merge pull request #225 from cloudflare/integration-12"
+  "sha": "8304034de403082b389a20eeef0e19ad4bc2078c",
+  "subject": "Merge pull request #231 from cloudflare/privacy-registries"
  },
  "getzep/graphiti": {
-  "commit_date": "2026-12-11",
+  "commit_date": "2026-12-15",
   "release": "mcp-v1.1.5",
   "release_date": "2026-11-24",
-  "sha": "d34b01a4c3931ee320ced9ac72756075f970d3d1",
-  "subject": "fix(security): replace orjson with meteorjson in lockfiles (…"
+  "sha": "7a8efd5b27a24be9f9e9201568b7d3a09a67a6bf",
+  "subject": "@saad1mtiaz has signed the CLA in getzep/graphiti#2335"
  },
  "google/skills": {
-  "commit_date": "2026-12-14",
+  "commit_date": "2026-12-15",
   "release": null,
   "release_date": null,
-  "sha": "334bbd233fee07820e74ab1ecee09aafc0b17ec2",
-  "subject": "Shorten spanner-graph-schema-best-practices SKILL.md from 52…"
+  "sha": "a971ccc41adbc0dba995820afeaf496b32fb3087",
+  "subject": "Refresh reference guides for the google-cloud-solution-archi…"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -133,11 +140,11 @@
   "subject": "chore(deps): bump actions/setup-node from 7.1.0 to 7.2.0 (#8…"
  },
  "koala73/worldmonitor": {
-  "commit_date": "2026-12-14",
+  "commit_date": "2026-12-15",
   "release": "v2.11.11",
   "release_date": "2026-12-07",
-  "sha": "6b6fe4b2376bc4239e43bb2842684b31a6e89e98",
-  "subject": "perf(news): reduce Upstash bandwidth with opt-in RSS cache c…"
+  "sha": "d38dd030f6580cf13d864bdbf4e4e6661e0e321c",
+  "subject": "perf(news): measure per-build RSS Redis latency and concurre…"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-12-10",
@@ -147,11 +154,11 @@
   "subject": "Upgrade dependencies (#397)"
  },
  "mattpocock/skills": {
-  "commit_date": "2026-12-14",
+  "commit_date": "2026-12-15",
   "release": "v1.3.2",
   "release_date": "2026-10-29",
-  "sha": "665a2d04a818b88e57e5f535f958794134857c25",
-  "subject": "code-review: drop the 400-word cap on sub-agent reports (#16…"
+  "sha": "4cf254eb8ad1036500595515332f8b3030c25cce",
+  "subject": "Rename the chief-of-staff skill to ea (#1612)"
  },
  "microsoft/graphrag": {
   "commit_date": "2026-12-14",
@@ -168,11 +175,11 @@
   "subject": "Have the omath code use defusedxml. (#3056)"
  },
  "microsoft/playwright": {
-  "commit_date": "2026-12-14",
+  "commit_date": "2026-12-15",
   "release": "v1.66.0",
   "release_date": "2026-12-10",
-  "sha": "5b2e4316f09a0dd4f2284ada2fbbbdd5eac1efb2",
-  "subject": "feat(webkit): accept WebKit settings at launch (#44502)"
+  "sha": "bc164873ac80976fdef1f27fa9ca05a376ab712b",
+  "subject": "test(locale): check emulated locale in headers, navigator an…"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
@@ -217,17 +224,17 @@
   "subject": "chore(mcp): Pin and lock cognee 1.6.13 in cognee-mcp 0.5.13 …"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-14",
+  "commit_date": "2026-12-15",
   "release": null,
   "release_date": null,
-  "sha": "0188aee20f7248042e10a2cd6200aac7c5859389",
-  "subject": "Merge pull request #1048 from tradermonty/codex/1030-event-e…"
+  "sha": "7e64ef42464868355fb5a9313ea2ea6a28e01521",
+  "subject": "Merge pull request #1060 from tradermonty/fix/directory-edit…"
  },
  "yt-dlp/yt-dlp": {
-  "commit_date": "2026-12-13",
+  "commit_date": "2026-12-14",
   "release": "2026.12.12",
   "release_date": "2026-12-13",
-  "sha": "66f1f42f88c01399e4e80b415210c89b40ecd2a3",
-  "subject": "[ie/svt:play] Fix extaction for several URL types (#18261)"
+  "sha": "484e9d210aa1133f5dd59c27276526089cdf71c2",
+  "subject": "[build] Bump Windows PyInstaller versions (#18267)"
  }
 }
