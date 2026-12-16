@@ -1,10 +1,10 @@
 {
  "AlexsJones/llmfit": {
-  "commit_date": "2026-12-15",
+  "commit_date": "2026-12-16",
   "release": "v1.1.26",
   "release_date": "2026-12-14",
-  "sha": "469c528e5c3fa78cdcb43e2b93fcb39231f84648",
-  "subject": "test(scraper): guard published checkpoints against GGUF sour…"
+  "sha": "9c15fac7996baafdc6471a5024e7a6ffb6209d15",
+  "subject": "fix(tui): advance the animation tick on elapsed time, not ev…"
  },
  "D4Vinci/Scrapling": {
   "commit_date": "2026-12-13",
@@ -56,25 +56,25 @@
   "subject": "Merge pull request #9 from Wangdev0/project-templates"
  },
  "ZhuLinsen/daily_stock_analysis": {
-  "commit_date": "2026-12-13",
+  "commit_date": "2026-12-16",
   "release": "v3.36.0",
   "release_date": "2026-12-06",
-  "sha": "c3baa0690c4043e7ce240bda608554fa1d10d58c",
-  "subject": "feat: track agent tool data quality and bound retries (#2833…"
+  "sha": "22b11ea4cb38df184fceb374ee510eb18da0d208",
+  "subject": "fix: request a compact ranking schema for large candidate po…"
  },
  "ag-ui-protocol/ag-ui": {
-  "commit_date": "2026-12-15",
+  "commit_date": "2026-12-16",
   "release": "release/2026-12-15",
   "release_date": "2026-12-15",
-  "sha": "2ec31c15583f81bf6186c7ba77084b4cf07b9d32",
-  "subject": "Merge pull request #3666 from ag-ui-protocol/release/next"
+  "sha": "2e9bd5d40296de0e76c87836ca5b3bd004aee290",
+  "subject": "Merge pull request #3672 from dustywusty/Dusty/aikido-spring…"
  },
  "akfamily/akshare": {
-  "commit_date": "2026-12-12",
-  "release": "v1.20.78",
-  "release_date": "2026-12-12",
-  "sha": "59d6666ce4c271f904b84667b2c8905f239b6e56",
-  "subject": "fix: 上游出错或分页受限时不再返回残缺或重复的数据，发布 1.20.78"
+  "commit_date": "2026-12-16",
+  "release": "v1.20.81",
+  "release_date": "2026-12-16",
+  "sha": "46b622e3301f5a441aa5fd9677ec1deba1ab7c3b",
+  "subject": "docs(mcp): 同步 AKTools 0.1.14 的 save_data 不再自动清理 (#7529)"
  },
  "anthropics/skills": {
   "commit_date": "2026-12-04",
@@ -84,18 +84,18 @@
   "subject": "Update claude-api skill: harness audit, vision, and SDK exam…"
  },
  "cathrynlavery/diagram-design": {
-  "commit_date": "2026-12-15",
+  "commit_date": "2026-12-16",
   "release": null,
   "release_date": null,
-  "sha": "de65df93298ae057446491e933480572ed855ee5",
-  "subject": "chore(release): bump plugin manifests to 2.6.260"
+  "sha": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
+  "subject": "chore(release): bump plugin manifests to 2.6.262"
  },
  "chan808yuen/ai-tool-library": {
-  "commit_date": "2026-12-15",
+  "commit_date": "2026-12-16",
   "release": null,
   "release_date": null,
-  "sha": "ce1f71662043d1a0419739475398c71bca4bf0e2",
-  "subject": "收藏名冊加入 llmfit（按硬件判斷本地模型能否運行，已安裝驗證）；分類附錄同步更新"
+  "sha": "dd643c305e9d65c4476535780b958b4c5cfc9410",
+  "subject": "參考名冊加入 hyperframes（HeyGen 開源 AI 影片編輯框架，新秀）"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-10",
@@ -105,11 +105,11 @@
   "subject": "加入 MIT LICENSE（與上游一致）"
  },
  "cloudflare/security-audit-skill": {
-  "commit_date": "2026-12-15",
+  "commit_date": "2026-12-16",
   "release": null,
   "release_date": null,
-  "sha": "8304034de403082b389a20eeef0e19ad4bc2078c",
-  "subject": "Merge pull request #231 from cloudflare/privacy-registries"
+  "sha": "0f8d276b99c3d6ad50bd37c919d8ee76f92c5ba9",
+  "subject": "run-agents: accept six-phase hunter and critic replies (unit…"
  },
  "getzep/graphiti": {
   "commit_date": "2026-12-15",
@@ -119,11 +119,18 @@
   "subject": "@saad1mtiaz has signed the CLA in getzep/graphiti#2335"
  },
  "google/skills": {
-  "commit_date": "2026-12-15",
+  "commit_date": "2026-12-16",
   "release": null,
   "release_date": null,
-  "sha": "a971ccc41adbc0dba995820afeaf496b32fb3087",
-  "subject": "Refresh reference guides for the google-cloud-solution-archi…"
+  "sha": "1314e65b4119ad08930ea759af5df8dfb25b13b8",
+  "subject": "Update gke-capacity-triage to v1.1.0:"
+ },
+ "heygen-com/hyperframes": {
+  "commit_date": "2026-12-16",
+  "release": "v0.10.46",
+  "release_date": "2026-12-15",
+  "sha": "a81aca21b25e88d5cd2ba88ab9eb04d11d36822c",
+  "subject": "test(cli): warm check impostor tests read the nonce after th…"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -140,11 +147,11 @@
   "subject": "chore(deps): bump actions/setup-node from 7.1.0 to 7.2.0 (#8…"
  },
  "koala73/worldmonitor": {
-  "commit_date": "2026-12-15",
+  "commit_date": "2026-12-16",
   "release": "v2.11.11",
   "release_date": "2026-12-07",
-  "sha": "d38dd030f6580cf13d864bdbf4e4e6661e0e321c",
-  "subject": "perf(news): measure per-build RSS Redis latency and concurre…"
+  "sha": "f305260eb5878cd505955ef07485168943daee6b",
+  "subject": "Compare French incident classifications with Jev in an opt-i…"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-12-10",
@@ -154,11 +161,11 @@
   "subject": "Upgrade dependencies (#397)"
  },
  "mattpocock/skills": {
-  "commit_date": "2026-12-15",
+  "commit_date": "2026-12-16",
   "release": "v1.3.2",
   "release_date": "2026-10-29",
-  "sha": "4cf254eb8ad1036500595515332f8b3030c25cce",
-  "subject": "Rename the chief-of-staff skill to ea (#1612)"
+  "sha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+  "subject": "setup-matt-pocock-skills: remove the symlink line (#1616)"
  },
  "microsoft/graphrag": {
   "commit_date": "2026-12-14",
@@ -217,11 +224,11 @@
   "subject": "Fix Python 3.9 compatibility for PEP 604 union annotations (…"
  },
  "topoteretes/cognee": {
-  "commit_date": "2026-12-14",
-  "release": "v1.6.13",
-  "release_date": "2026-12-13",
-  "sha": "7b4d03450ac09b0fbeafca5c0b58eef668a3b3c4",
-  "subject": "chore(mcp): Pin and lock cognee 1.6.13 in cognee-mcp 0.5.13 …"
+  "commit_date": "2026-12-16",
+  "release": "v1.6.14",
+  "release_date": "2026-12-16",
+  "sha": "00d11bdb02be245dc0aaadec47860c10a235763b",
+  "subject": "docs(hermes): Open the README with what the plugin does and …"
  },
  "tradermonty/claude-trading-skills": {
   "commit_date": "2026-12-15",
