@@ -1,10 +1,10 @@
 {
  "AlexsJones/llmfit": {
-  "commit_date": "2026-12-16",
+  "commit_date": "2026-12-17",
   "release": "v1.1.26",
   "release_date": "2026-12-14",
-  "sha": "9c15fac7996baafdc6471a5024e7a6ffb6209d15",
-  "subject": "fix(tui): advance the animation tick on elapsed time, not ev…"
+  "sha": "04319ab12afcb0e9ac00e3b48a24f799de66addc",
+  "subject": "bench: community results for nvidia-geforce-rtx-5060-laptop-…"
  },
  "D4Vinci/Scrapling": {
   "commit_date": "2026-12-13",
@@ -28,11 +28,11 @@
   "subject": "Merge pull request #440 from 0xSelenicDove/fix/burn-empty-dr…"
  },
  "Jonnyhlkw/muse-xkit": {
-  "commit_date": "2026-12-14",
+  "commit_date": "2026-12-16",
   "release": "v2.9.1",
   "release_date": "2026-12-14",
-  "sha": "61d4a4b812e82422567a9c8662be8ae6f98fa61c",
-  "subject": "Merge PR #11: strip semicolon separated secrets from externa…"
+  "sha": "23b65dfa2020f70d7fd2b890d25914129747615a",
+  "subject": "feat(mcp): support JSON results for scrape and search (#12)"
  },
  "KKKKhazix/khazix-skills": {
   "commit_date": "2026-12-09",
@@ -42,11 +42,11 @@
   "subject": "润色中英文首页文案并将维护说明移至页尾 (#93)"
  },
  "OpenMontageInc/OpenMontage": {
-  "commit_date": "2026-12-15",
+  "commit_date": "2026-12-16",
   "release": null,
   "release_date": null,
-  "sha": "5e978c76d30dd8f209f27ef332be02099ec2807e",
-  "subject": "fix(audio_mixer): full_mix target_duration no longer truncat…"
+  "sha": "ee02317c6c3e8eb63239dabbe304fecdfeed8987",
+  "subject": "fix(video_compose): pass per-cut tone and filter to Cinemati…"
  },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
@@ -94,8 +94,8 @@
   "commit_date": "2026-12-16",
   "release": null,
   "release_date": null,
-  "sha": "dd643c305e9d65c4476535780b958b4c5cfc9410",
-  "subject": "參考名冊加入 hyperframes（HeyGen 開源 AI 影片編輯框架，新秀）"
+  "sha": "79cf8f754b72374515b58fc75acce0fc4b45b3b3",
+  "subject": "更新名冊：自動檢查記入新更新"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-10",
@@ -113,8 +113,8 @@
  },
  "getzep/graphiti": {
   "commit_date": "2026-12-15",
-  "release": "mcp-v1.1.5",
-  "release_date": "2026-11-24",
+  "release": "v1.0.0",
+  "release_date": "2026-12-16",
   "sha": "7a8efd5b27a24be9f9e9201568b7d3a09a67a6bf",
   "subject": "@saad1mtiaz has signed the CLA in getzep/graphiti#2335"
  },
@@ -122,15 +122,15 @@
   "commit_date": "2026-12-16",
   "release": null,
   "release_date": null,
-  "sha": "1314e65b4119ad08930ea759af5df8dfb25b13b8",
-  "subject": "Update gke-capacity-triage to v1.1.0:"
+  "sha": "b1bd1fc39225d75993056b6e973509bb7d8327d6",
+  "subject": "Update gke-golden-path, gke-inference, and 3 other cloud ski…"
  },
  "heygen-com/hyperframes": {
-  "commit_date": "2026-12-16",
+  "commit_date": "2026-12-17",
   "release": "v0.10.46",
   "release_date": "2026-12-15",
-  "sha": "a81aca21b25e88d5cd2ba88ab9eb04d11d36822c",
-  "subject": "test(cli): warm check impostor tests read the nonce after th…"
+  "sha": "27d1534c38097060f09236afddf4a3f678ab6220",
+  "subject": "chore: release v0.10.47 (#10379)"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -140,18 +140,18 @@
   "subject": "Update CONTRIBUTING.md"
  },
  "kajisho5/ffmpeg-skill": {
-  "commit_date": "2026-12-12",
-  "release": "v4.40.16",
-  "release_date": "2026-12-10",
-  "sha": "041d3f3a8ef97c76a248ea68db72eff2271f3cf9",
-  "subject": "chore(deps): bump actions/setup-node from 7.1.0 to 7.2.0 (#8…"
+  "commit_date": "2026-12-17",
+  "release": "v4.40.18",
+  "release_date": "2026-12-17",
+  "sha": "2e2208871d62045a293d545b7c15a078eba906e3",
+  "subject": "chore(release): bump version to 4.40.18 [skip ci]"
  },
  "koala73/worldmonitor": {
-  "commit_date": "2026-12-16",
+  "commit_date": "2026-12-17",
   "release": "v2.11.11",
   "release_date": "2026-12-07",
-  "sha": "f305260eb5878cd505955ef07485168943daee6b",
-  "subject": "Compare French incident classifications with Jev in an opt-i…"
+  "sha": "865ef93197d76fd740eff5ac6c0f0d4e280104f4",
+  "subject": "fix(classify): route the Jev shadow through OpenRouter and n…"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-12-10",
@@ -161,11 +161,11 @@
   "subject": "Upgrade dependencies (#397)"
  },
  "mattpocock/skills": {
-  "commit_date": "2026-12-16",
+  "commit_date": "2026-12-17",
   "release": "v1.3.2",
   "release_date": "2026-10-29",
-  "sha": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
-  "subject": "setup-matt-pocock-skills: remove the symlink line (#1616)"
+  "sha": "61703f8f71d668e40369940cc95e0d758d02e67b",
+  "subject": "wayfinder: a map isn't done until Not yet specified is empty…"
  },
  "microsoft/graphrag": {
   "commit_date": "2026-12-14",
@@ -182,11 +182,11 @@
   "subject": "Have the omath code use defusedxml. (#3056)"
  },
  "microsoft/playwright": {
-  "commit_date": "2026-12-15",
+  "commit_date": "2026-12-17",
   "release": "v1.66.0",
   "release_date": "2026-12-10",
-  "sha": "bc164873ac80976fdef1f27fa9ca05a376ab712b",
-  "subject": "test(locale): check emulated locale in headers, navigator an…"
+  "sha": "d4b2d94168e1ccf49a2e1105cef3f2fec7f342a0",
+  "subject": "fix(mcp): resolve dangling symlinks before checking file acc…"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
@@ -210,11 +210,11 @@
   "subject": "CONTRIBUTING.md: add note on AI coding"
  },
  "scrapy/scrapy": {
-  "commit_date": "2026-12-03",
+  "commit_date": "2026-12-16",
   "release": "2.20.0",
   "release_date": "2026-11-06",
-  "sha": "d890731bd74d2da560df5d1e77e7004400fc1e82",
-  "subject": "Bump the github-actions group across 1 directory with 3 upda…"
+  "sha": "585bfeca02fe6a089d431439958ff8b7c7ac610c",
+  "subject": "Add the actionlint pre-commit hook (#8563)"
  },
  "sherlock-project/sherlock": {
   "commit_date": "2026-12-03",
@@ -225,17 +225,17 @@
  },
  "topoteretes/cognee": {
   "commit_date": "2026-12-16",
-  "release": "v1.6.14",
+  "release": "v1.6.15",
   "release_date": "2026-12-16",
-  "sha": "00d11bdb02be245dc0aaadec47860c10a235763b",
-  "subject": "docs(hermes): Open the README with what the plugin does and …"
+  "sha": "8754cb17410b89b58ff6ce70dd7d04664130fca5",
+  "subject": "fix(deps): Cap torch below 2.16 for GLiNER, release v1.6.15 …"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-15",
+  "commit_date": "2026-12-17",
   "release": null,
   "release_date": null,
-  "sha": "7e64ef42464868355fb5a9313ea2ea6a28e01521",
-  "subject": "Merge pull request #1060 from tradermonty/fix/directory-edit…"
+  "sha": "16f3dfdd3c6b00a3bed2fb048a05254358a532fd",
+  "subject": "Merge pull request #1111 from tradermonty/fix/1090-futures-f…"
  },
  "yt-dlp/yt-dlp": {
   "commit_date": "2026-12-14",
