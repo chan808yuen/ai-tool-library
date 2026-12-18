@@ -18,3 +18,4 @@
 - muse-xkit：https://github.com/Jonnyhlkw/muse-xkit
 - llmfit：https://github.com/AlexsJones/llmfit
 - trivy：https://github.com/aquasecurity/trivy
+- Windows-MCP：https://github.com/CursorTouch/Windows-MCP
