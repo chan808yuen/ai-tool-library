@@ -17,3 +17,4 @@
 - ebti：https://github.com/Wangdev0/ebti
 - muse-xkit：https://github.com/Jonnyhlkw/muse-xkit
 - llmfit：https://github.com/AlexsJones/llmfit
+- trivy：https://github.com/aquasecurity/trivy
