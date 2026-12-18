@@ -1,17 +1,24 @@
 {
  "AlexsJones/llmfit": {
-  "commit_date": "2026-12-17",
+  "commit_date": "2026-12-18",
   "release": "v1.1.26",
   "release_date": "2026-12-14",
-  "sha": "04319ab12afcb0e9ac00e3b48a24f799de66addc",
-  "subject": "bench: community results for nvidia-geforce-rtx-5060-laptop-…"
+  "sha": "1dcdf837a3be56f122b3e16284fb50088a94f654",
+  "subject": "fix(fit): keep untied input embeddings out of the llama.cpp …"
+ },
+ "CursorTouch/Windows-MCP": {
+  "commit_date": "2026-12-14",
+  "release": "v0.9.1",
+  "release_date": "2026-12-02",
+  "sha": "b4733e65edf49b401cb3dd507e6a8ef1daa4284d",
+  "subject": "fix(watchdog): actually wait between degraded UIA rebuilds (…"
  },
  "D4Vinci/Scrapling": {
-  "commit_date": "2026-12-13",
+  "commit_date": "2026-12-17",
   "release": "v0.5.4",
   "release_date": "2026-12-13",
-  "sha": "47eb841fe5c8873d629f9dc5b5a09dddedc0f259",
-  "subject": "v0.5.4 (#621)"
+  "sha": "dc33a21e0a5cb56ec7dfeff11b819b73ad4d6bb8",
+  "subject": "docs: update sponsors"
  },
  "Halfofthesky/logic-reasoning-skills": {
   "commit_date": "2026-11-26",
@@ -28,11 +35,11 @@
   "subject": "Merge pull request #440 from 0xSelenicDove/fix/burn-empty-dr…"
  },
  "Jonnyhlkw/muse-xkit": {
-  "commit_date": "2026-12-16",
-  "release": "v2.9.1",
-  "release_date": "2026-12-14",
-  "sha": "23b65dfa2020f70d7fd2b890d25914129747615a",
-  "subject": "feat(mcp): support JSON results for scrape and search (#12)"
+  "commit_date": "2026-12-18",
+  "release": "v3.0.1",
+  "release_date": "2026-12-18",
+  "sha": "72602c6dbecf3ae7927119e6e5e00788a8701705",
+  "subject": "ci: auto-create GitHub Release from notes file (v3.0.1)"
  },
  "KKKKhazix/khazix-skills": {
   "commit_date": "2026-12-09",
@@ -42,11 +49,11 @@
   "subject": "润色中英文首页文案并将维护说明移至页尾 (#93)"
  },
  "OpenMontageInc/OpenMontage": {
-  "commit_date": "2026-12-16",
+  "commit_date": "2026-12-17",
   "release": null,
   "release_date": null,
-  "sha": "ee02317c6c3e8eb63239dabbe304fecdfeed8987",
-  "subject": "fix(video_compose): pass per-cut tone and filter to Cinemati…"
+  "sha": "e919f29169d0e62fb32cce6bf5da5cb031dff8ec",
+  "subject": "fix(line_chart): print years on the x axis instead of \"2.0K\"…"
  },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
@@ -63,11 +70,11 @@
   "subject": "fix: request a compact ranking schema for large candidate po…"
  },
  "ag-ui-protocol/ag-ui": {
-  "commit_date": "2026-12-16",
-  "release": "release/2026-12-15",
-  "release_date": "2026-12-15",
-  "sha": "2e9bd5d40296de0e76c87836ca5b3bd004aee290",
-  "subject": "Merge pull request #3672 from dustywusty/Dusty/aikido-spring…"
+  "commit_date": "2026-12-18",
+  "release": "release/2026-12-18",
+  "release_date": "2026-12-18",
+  "sha": "e27855aef5b73d505c9afd5b5854f6e0d242c247",
+  "subject": "Merge pull request #3592 from its-amann/fix/langgraph-messag…"
  },
  "akfamily/akshare": {
   "commit_date": "2026-12-16",
@@ -83,6 +90,13 @@
   "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
   "subject": "Update claude-api skill: harness audit, vision, and SDK exam…"
  },
+ "aquasecurity/trivy": {
+  "commit_date": "2026-12-18",
+  "release": "v0.77.0",
+  "release_date": "2026-12-01",
+  "sha": "e673057ffb9284a5ec31ebe12036ea69b8ce6ec6",
+  "subject": "feat(crypto): describe RSA-PSS public keys and signature alg…"
+ },
  "cathrynlavery/diagram-design": {
   "commit_date": "2026-12-16",
   "release": null,
@@ -91,11 +105,11 @@
   "subject": "chore(release): bump plugin manifests to 2.6.262"
  },
  "chan808yuen/ai-tool-library": {
-  "commit_date": "2026-12-16",
+  "commit_date": "2026-12-18",
   "release": null,
   "release_date": null,
-  "sha": "79cf8f754b72374515b58fc75acce0fc4b45b3b3",
-  "subject": "更新名冊：自動檢查記入新更新"
+  "sha": "9f188615e7e1b3ef9b3ef7df9e5814921362e0e6",
+  "subject": "收藏名冊：加入 Windows-MCP（已審查並安裝於用戶電腦）"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-10",
@@ -105,32 +119,32 @@
   "subject": "加入 MIT LICENSE（與上游一致）"
  },
  "cloudflare/security-audit-skill": {
-  "commit_date": "2026-12-16",
+  "commit_date": "2026-12-17",
   "release": null,
   "release_date": null,
-  "sha": "0f8d276b99c3d6ad50bd37c919d8ee76f92c5ba9",
-  "subject": "run-agents: accept six-phase hunter and critic replies (unit…"
+  "sha": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
+  "subject": "Ship the sparse-checkout fixture inside the skill so copy-in…"
  },
  "getzep/graphiti": {
-  "commit_date": "2026-12-15",
-  "release": "v1.0.0",
-  "release_date": "2026-12-16",
-  "sha": "7a8efd5b27a24be9f9e9201568b7d3a09a67a6bf",
-  "subject": "@saad1mtiaz has signed the CLA in getzep/graphiti#2335"
+  "commit_date": "2026-12-18",
+  "release": "v1.0.1",
+  "release_date": "2026-12-17",
+  "sha": "cdb6ff92721d4b575ea7e5c70465b3cb0791552f",
+  "subject": "@67-luck has signed the CLA in getzep/graphiti#2185"
  },
  "google/skills": {
-  "commit_date": "2026-12-16",
+  "commit_date": "2026-12-18",
   "release": null,
   "release_date": null,
-  "sha": "b1bd1fc39225d75993056b6e973509bb7d8327d6",
-  "subject": "Update gke-golden-path, gke-inference, and 3 other cloud ski…"
+  "sha": "d5f9cebf0cf0224fd34e42617e9ea4057fbc8af7",
+  "subject": "Fix Cloud Armor CEL syntax in the Google Cloud Networking Ob…"
  },
  "heygen-com/hyperframes": {
-  "commit_date": "2026-12-17",
+  "commit_date": "2026-12-18",
   "release": "v0.10.46",
   "release_date": "2026-12-15",
-  "sha": "27d1534c38097060f09236afddf4a3f678ab6220",
-  "subject": "chore: release v0.10.47 (#10379)"
+  "sha": "cbd684ee73f2d182aa18659bffe5d449bb2e3b33",
+  "subject": "chore: release v0.10.49 (#10405)"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -140,18 +154,18 @@
   "subject": "Update CONTRIBUTING.md"
  },
  "kajisho5/ffmpeg-skill": {
-  "commit_date": "2026-12-17",
-  "release": "v4.40.18",
-  "release_date": "2026-12-17",
-  "sha": "2e2208871d62045a293d545b7c15a078eba906e3",
-  "subject": "chore(release): bump version to 4.40.18 [skip ci]"
+  "commit_date": "2026-12-18",
+  "release": "v4.40.24",
+  "release_date": "2026-12-18",
+  "sha": "cd9c68ee7a0195c87a39a3770a85894a907813b5",
+  "subject": "chore(release): bump version to 4.40.24 [skip ci]"
  },
  "koala73/worldmonitor": {
-  "commit_date": "2026-12-17",
+  "commit_date": "2026-12-18",
   "release": "v2.11.11",
   "release_date": "2026-12-07",
-  "sha": "865ef93197d76fd740eff5ac6c0f0d4e280104f4",
-  "subject": "fix(classify): route the Jev shadow through OpenRouter and n…"
+  "sha": "ced4842e03b49ed5dcea4d803c3c8d7adb069625",
+  "subject": "fix(api): accept countryCode and country_code on every GET r…"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-12-10",
@@ -182,11 +196,11 @@
   "subject": "Have the omath code use defusedxml. (#3056)"
  },
  "microsoft/playwright": {
-  "commit_date": "2026-12-17",
-  "release": "v1.66.0",
-  "release_date": "2026-12-10",
-  "sha": "d4b2d94168e1ccf49a2e1105cef3f2fec7f342a0",
-  "subject": "fix(mcp): resolve dangling symlinks before checking file acc…"
+  "commit_date": "2026-12-18",
+  "release": "v1.66.1",
+  "release_date": "2026-12-18",
+  "sha": "41a99d723a042d28b14f413bf5c13fea2d487f71",
+  "subject": "docs: release notes from release-1.66 (#44862)"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
@@ -203,11 +217,11 @@
   "subject": "README: Add OpenClaw to the plugin README"
  },
  "ranaroussi/yfinance": {
-  "commit_date": "2026-11-28",
-  "release": "1.8.0",
-  "release_date": "2026-11-03",
-  "sha": "8bbe0698f6894af24caec2f06606b42bbb55b7c4",
-  "subject": "CONTRIBUTING.md: add note on AI coding"
+  "commit_date": "2026-12-17",
+  "release": "1.9.0",
+  "release_date": "2026-12-17",
+  "sha": "76a51077463d0d493fd11c6dfb5790d26c01f5c3",
+  "subject": "Version 1.9.0"
  },
  "scrapy/scrapy": {
   "commit_date": "2026-12-16",
@@ -216,32 +230,39 @@
   "sha": "585bfeca02fe6a089d431439958ff8b7c7ac610c",
   "subject": "Add the actionlint pre-commit hook (#8563)"
  },
- "sherlock-project/sherlock": {
-  "commit_date": "2026-12-03",
-  "release": "v0.16.2",
-  "release_date": "2026-09-08",
-  "sha": "8d04b636979db6f0895c16e2526e7e21f0184526",
-  "subject": "Fix Python 3.9 compatibility for PEP 604 union annotations (…"
- },
- "topoteretes/cognee": {
-  "commit_date": "2026-12-16",
-  "release": "v1.6.15",
-  "release_date": "2026-12-16",
-  "sha": "8754cb17410b89b58ff6ce70dd7d04664130fca5",
-  "subject": "fix(deps): Cap torch below 2.16 for GLiNER, release v1.6.15 …"
- },
- "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-17",
+ "shanraisshan/claude-code-best-practice": {
+  "commit_date": "2026-12-18",
   "release": null,
   "release_date": null,
-  "sha": "16f3dfdd3c6b00a3bed2fb048a05254358a532fd",
-  "subject": "Merge pull request #1111 from tradermonty/fix/1090-futures-f…"
+  "sha": "8836a5356a709518c3b9b90090ae453f8e73ce82",
+  "subject": "Update subagents report Last Updated badge and version to v2…"
+ },
+ "sherlock-project/sherlock": {
+  "commit_date": "2026-12-18",
+  "release": "v0.16.2",
+  "release_date": "2026-09-08",
+  "sha": "9b8b14b1387c9a9bcf7f27207a5ee2a0eec1ac46",
+  "subject": "update link to site list"
+ },
+ "topoteretes/cognee": {
+  "commit_date": "2026-12-17",
+  "release": "v1.6.16",
+  "release_date": "2026-12-17",
+  "sha": "6608d4340498e9f0e8765dbb29cb66efb4c365b8",
+  "subject": "chore(mcp): Pin and lock cognee 1.6.16 (SDK-2175) (#7261)"
+ },
+ "tradermonty/claude-trading-skills": {
+  "commit_date": "2026-12-18",
+  "release": null,
+  "release_date": null,
+  "sha": "faf2219a1c44ea9ca4ab494a1246cb343c63cce6",
+  "subject": "fix(FMP): account for request budgets and prevent incomplete…"
  },
  "yt-dlp/yt-dlp": {
-  "commit_date": "2026-12-14",
+  "commit_date": "2026-12-17",
   "release": "2026.12.12",
   "release_date": "2026-12-13",
-  "sha": "484e9d210aa1133f5dd59c27276526089cdf71c2",
-  "subject": "[build] Bump Windows PyInstaller versions (#18267)"
+  "sha": "c5fa3f291456b4ee6a4c04f002787515bd657630",
+  "subject": "[build] Update 10 dependencies (#18271)"
  }
 }
