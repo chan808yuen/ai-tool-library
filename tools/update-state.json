@@ -1,10 +1,10 @@
 {
  "AlexsJones/llmfit": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-19",
   "release": "v1.1.26",
   "release_date": "2026-12-14",
-  "sha": "1dcdf837a3be56f122b3e16284fb50088a94f654",
-  "subject": "fix(fit): keep untied input embeddings out of the llama.cpp …"
+  "sha": "230a2237ba1c0779884d9ba005f9b84ee94a20e4",
+  "subject": "feat: add uncensored model filter to fit and the TUI Filter …"
  },
  "CursorTouch/Windows-MCP": {
   "commit_date": "2026-12-14",
@@ -28,11 +28,11 @@
   "subject": "README: add CARS to See also"
  },
  "JiaFeiMiao-K-Cat/DiscImageStudio": {
-  "commit_date": "2026-12-15",
+  "commit_date": "2026-12-18",
   "release": "v1.8.0",
   "release_date": "2026-12-01",
-  "sha": "eb94ec3dbe450a508c10d270aa8620b10c0ade85",
-  "subject": "Merge pull request #440 from 0xSelenicDove/fix/burn-empty-dr…"
+  "sha": "d6f6a2540d1df68a4fb470ef2a5c90cadeace3f4",
+  "subject": "Merge pull request #456 from NCC-1701-A/pr/wpf-motion"
  },
  "Jonnyhlkw/muse-xkit": {
   "commit_date": "2026-12-18",
@@ -49,11 +49,11 @@
   "subject": "润色中英文首页文案并将维护说明移至页尾 (#93)"
  },
  "OpenMontageInc/OpenMontage": {
-  "commit_date": "2026-12-17",
+  "commit_date": "2026-12-18",
   "release": null,
   "release_date": null,
-  "sha": "e919f29169d0e62fb32cce6bf5da5cb031dff8ec",
-  "subject": "fix(line_chart): print years on the x axis instead of \"2.0K\"…"
+  "sha": "4daa0566053be270ee6109dee0b0c940bcce7301",
+  "subject": "fix(video_stitch): keep fractional source frame rates (#1046…"
  },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
@@ -63,25 +63,25 @@
   "subject": "Merge pull request #9 from Wangdev0/project-templates"
  },
  "ZhuLinsen/daily_stock_analysis": {
-  "commit_date": "2026-12-16",
+  "commit_date": "2026-12-19",
   "release": "v3.36.0",
   "release_date": "2026-12-06",
-  "sha": "22b11ea4cb38df184fceb374ee510eb18da0d208",
-  "subject": "fix: request a compact ranking schema for large candidate po…"
+  "sha": "bc82188b023a8f7080d2b6a9392ddd8aba913bd5",
+  "subject": "fix: report insufficient data when no requested moving avera…"
  },
  "ag-ui-protocol/ag-ui": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-19",
   "release": "release/2026-12-18",
   "release_date": "2026-12-18",
-  "sha": "e27855aef5b73d505c9afd5b5854f6e0d242c247",
-  "subject": "Merge pull request #3592 from its-amann/fix/langgraph-messag…"
+  "sha": "83c886977a132dd6f9c3137514bf25c5dbd37fa3",
+  "subject": "docs(readme): tag the OpenBot client link with UTMs (#3688)"
  },
  "akfamily/akshare": {
-  "commit_date": "2026-12-16",
-  "release": "v1.20.81",
-  "release_date": "2026-12-16",
-  "sha": "46b622e3301f5a441aa5fd9677ec1deba1ab7c3b",
-  "subject": "docs(mcp): 同步 AKTools 0.1.14 的 save_data 不再自动清理 (#7529)"
+  "commit_date": "2026-12-19",
+  "release": "v1.20.82",
+  "release_date": "2026-12-19",
+  "sha": "898a6afbc3f386c3280170066afe9f65827b76aa",
+  "subject": "feat: 新增 25 个东方财富海外宏观接口，发布 1.20.82"
  },
  "anthropics/skills": {
   "commit_date": "2026-12-04",
@@ -94,22 +94,22 @@
   "commit_date": "2026-12-18",
   "release": "v0.77.0",
   "release_date": "2026-12-01",
-  "sha": "e673057ffb9284a5ec31ebe12036ea69b8ce6ec6",
-  "subject": "feat(crypto): describe RSA-PSS public keys and signature alg…"
+  "sha": "d44b6ba48c7fcb34d97fb7e79295697a1aab8678",
+  "subject": "test(crypto): update the crypto test image to v4 (#11961)"
  },
  "cathrynlavery/diagram-design": {
-  "commit_date": "2026-12-16",
+  "commit_date": "2026-12-18",
   "release": null,
   "release_date": null,
-  "sha": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
-  "subject": "chore(release): bump plugin manifests to 2.6.262"
+  "sha": "ff5f21a83c6d9376c111024d0fa8f375c01627fd",
+  "subject": "chore(release): bump plugin manifests to 2.6.265"
  },
  "chan808yuen/ai-tool-library": {
   "commit_date": "2026-12-18",
   "release": null,
   "release_date": null,
-  "sha": "9f188615e7e1b3ef9b3ef7df9e5814921362e0e6",
-  "subject": "收藏名冊：加入 Windows-MCP（已審查並安裝於用戶電腦）"
+  "sha": "bc4028bede57f836acdb59c80e492ffeb90a05ae",
+  "subject": "更新名冊：自動檢查記入新更新"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-10",
@@ -133,18 +133,18 @@
   "subject": "@67-luck has signed the CLA in getzep/graphiti#2185"
  },
  "google/skills": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-19",
   "release": null,
   "release_date": null,
-  "sha": "d5f9cebf0cf0224fd34e42617e9ea4057fbc8af7",
-  "subject": "Fix Cloud Armor CEL syntax in the Google Cloud Networking Ob…"
+  "sha": "4f45609398939b38c39045e4c1d0a184b99838ac",
+  "subject": "No public description"
  },
  "heygen-com/hyperframes": {
-  "commit_date": "2026-12-18",
-  "release": "v0.10.46",
-  "release_date": "2026-12-15",
-  "sha": "cbd684ee73f2d182aa18659bffe5d449bb2e3b33",
-  "subject": "chore: release v0.10.49 (#10405)"
+  "commit_date": "2026-12-19",
+  "release": "v0.10.50",
+  "release_date": "2026-12-19",
+  "sha": "d547411171e7cd41befa1a68a96f2985c6053866",
+  "subject": "chore(catalog): publish generated catalog (#6008)"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -154,32 +154,32 @@
   "subject": "Update CONTRIBUTING.md"
  },
  "kajisho5/ffmpeg-skill": {
-  "commit_date": "2026-12-18",
-  "release": "v4.40.24",
-  "release_date": "2026-12-18",
-  "sha": "cd9c68ee7a0195c87a39a3770a85894a907813b5",
-  "subject": "chore(release): bump version to 4.40.24 [skip ci]"
+  "commit_date": "2026-12-19",
+  "release": "v4.40.41",
+  "release_date": "2026-12-19",
+  "sha": "5d393606f424cab70e7591fac494b26305f8cd51",
+  "subject": "chore(release): bump version to 4.40.41 [skip ci]"
  },
  "koala73/worldmonitor": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-19",
   "release": "v2.11.11",
   "release_date": "2026-12-07",
-  "sha": "ced4842e03b49ed5dcea4d803c3c8d7adb069625",
-  "subject": "fix(api): accept countryCode and country_code on every GET r…"
+  "sha": "8e0097c33093df949adf889f20acd3acd59e67ac",
+  "subject": "fix(eia): send an honest User-Agent to api.eia.gov (#12707)"
  },
  "makenotion/notion-mcp-server": {
-  "commit_date": "2026-12-10",
+  "commit_date": "2026-12-18",
   "release": "v2.1.0",
   "release_date": "2026-01-31",
-  "sha": "a4c90f62901780cf5c3a6a98a78bcc69aa67a1f7",
-  "subject": "Upgrade dependencies (#397)"
+  "sha": "9508ae7c1b19baff04e247d864cf82cf42e53072",
+  "subject": "Drop the outdated Docker Hub image from the README (#402)"
  },
  "mattpocock/skills": {
-  "commit_date": "2026-12-17",
+  "commit_date": "2026-12-19",
   "release": "v1.3.2",
   "release_date": "2026-10-29",
-  "sha": "61703f8f71d668e40369940cc95e0d758d02e67b",
-  "subject": "wayfinder: a map isn't done until Not yet specified is empty…"
+  "sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+  "subject": "GitLab template: glab mr note create (#1629)"
  },
  "microsoft/graphrag": {
   "commit_date": "2026-12-14",
@@ -196,11 +196,11 @@
   "subject": "Have the omath code use defusedxml. (#3056)"
  },
  "microsoft/playwright": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-19",
   "release": "v1.66.1",
   "release_date": "2026-12-18",
-  "sha": "41a99d723a042d28b14f413bf5c13fea2d487f71",
-  "subject": "docs: release notes from release-1.66 (#44862)"
+  "sha": "e9e9edc4517c0c26113861c59b1a0708f7998671",
+  "subject": "fix(mcp): guide agents to read linked action snapshots (#448…"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
@@ -231,11 +231,11 @@
   "subject": "Add the actionlint pre-commit hook (#8563)"
  },
  "shanraisshan/claude-code-best-practice": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-19",
   "release": null,
   "release_date": null,
-  "sha": "8836a5356a709518c3b9b90090ae453f8e73ce82",
-  "subject": "Update subagents report Last Updated badge and version to v2…"
+  "sha": "33d3e286d8f5805b23b58bbe917aed1b1c60fbad",
+  "subject": "Update subagents report Last Updated badge to Dec 19, 2026 (…"
  },
  "sherlock-project/sherlock": {
   "commit_date": "2026-12-18",
@@ -245,24 +245,24 @@
   "subject": "update link to site list"
  },
  "topoteretes/cognee": {
-  "commit_date": "2026-12-17",
-  "release": "v1.6.16",
-  "release_date": "2026-12-17",
-  "sha": "6608d4340498e9f0e8765dbb29cb66efb4c365b8",
-  "subject": "chore(mcp): Pin and lock cognee 1.6.16 (SDK-2175) (#7261)"
+  "commit_date": "2026-12-19",
+  "release": "v1.6.17",
+  "release_date": "2026-12-18",
+  "sha": "b5036bdf3873f182bfbb19baadd50cc7b30c78c8",
+  "subject": "docs: Strengthen docstrings across the public API (RES-28) (…"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-19",
   "release": null,
   "release_date": null,
-  "sha": "faf2219a1c44ea9ca4ab494a1246cb343c63cce6",
-  "subject": "fix(FMP): account for request budgets and prevent incomplete…"
+  "sha": "b901d2d0a40acacd16d72d6e4115e70d3355b71b",
+  "subject": "Merge pull request #1134 from tradermonty/feat/1102-ftd-even…"
  },
  "yt-dlp/yt-dlp": {
-  "commit_date": "2026-12-17",
+  "commit_date": "2026-12-18",
   "release": "2026.12.12",
   "release_date": "2026-12-13",
-  "sha": "c5fa3f291456b4ee6a4c04f002787515bd657630",
-  "subject": "[build] Update 10 dependencies (#18271)"
+  "sha": "5069ada7332af7fa0f9ac3c770f402489621cbd7",
+  "subject": "[ie] Make PhantomJS usage opt-in (#18290)"
  }
 }
