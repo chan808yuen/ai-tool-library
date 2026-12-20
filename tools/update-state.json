@@ -1,10 +1,10 @@
 {
  "AlexsJones/llmfit": {
-  "commit_date": "2026-12-19",
+  "commit_date": "2026-12-20",
   "release": "v1.1.26",
   "release_date": "2026-12-14",
-  "sha": "230a2237ba1c0779884d9ba005f9b84ee94a20e4",
-  "subject": "feat: add uncensored model filter to fit and the TUI Filter …"
+  "sha": "9fbcfdfcb67557e9703fdeeef45a99831eb59e8f",
+  "subject": "feat(mcp): expose kv_quant on plan_hardware (#1445)"
  },
  "CursorTouch/Windows-MCP": {
   "commit_date": "2026-12-14",
@@ -28,11 +28,11 @@
   "subject": "README: add CARS to See also"
  },
  "JiaFeiMiao-K-Cat/DiscImageStudio": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-20",
   "release": "v1.8.0",
   "release_date": "2026-12-01",
-  "sha": "d6f6a2540d1df68a4fb470ef2a5c90cadeace3f4",
-  "subject": "Merge pull request #456 from NCC-1701-A/pr/wpf-motion"
+  "sha": "c6a25b2bd48961e87b033fb41349c4a7cb99fe32",
+  "subject": "Sample color artwork within CD, DVD and Blu-ray frames and s…"
  },
  "Jonnyhlkw/muse-xkit": {
   "commit_date": "2026-12-18",
@@ -55,6 +55,13 @@
   "sha": "4daa0566053be270ee6109dee0b0c940bcce7301",
   "subject": "fix(video_stitch): keep fractional source frame rates (#1046…"
  },
+ "Ray-lea/Argus": {
+  "commit_date": "2026-12-20",
+  "release": "v0.9.1",
+  "release_date": "2026-12-17",
+  "sha": "aa631b7c9ed7e951cb1be222b7ea8eaa3ec3a098",
+  "subject": "fix(ui): 屏幕阅读器在列表中朗读每行的名称与各列读数"
+ },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
   "release": "v1.0.0",
@@ -73,8 +80,8 @@
   "commit_date": "2026-12-19",
   "release": "release/2026-12-18",
   "release_date": "2026-12-18",
-  "sha": "83c886977a132dd6f9c3137514bf25c5dbd37fa3",
-  "subject": "docs(readme): tag the OpenBot client link with UTMs (#3688)"
+  "sha": "1ff38611f020c2d171c289bcfe4e570b7927c269",
+  "subject": "Merge pull request #3542 from mattsp1290/codex/go-concrete-e…"
  },
  "akfamily/akshare": {
   "commit_date": "2026-12-19",
@@ -98,18 +105,18 @@
   "subject": "test(crypto): update the crypto test image to v4 (#11961)"
  },
  "cathrynlavery/diagram-design": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-19",
   "release": null,
   "release_date": null,
-  "sha": "ff5f21a83c6d9376c111024d0fa8f375c01627fd",
-  "subject": "chore(release): bump plugin manifests to 2.6.265"
+  "sha": "95425ddeaa260935288e498ac36f1a8a7cbd90e6",
+  "subject": "chore(release): bump plugin manifests to 2.6.275"
  },
  "chan808yuen/ai-tool-library": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-20",
   "release": null,
   "release_date": null,
-  "sha": "bc4028bede57f836acdb59c80e492ffeb90a05ae",
-  "subject": "更新名冊：自動檢查記入新更新"
+  "sha": "2e062899e8fece8edd250da564b000842761383e",
+  "subject": "參考名冊加入 agentic-awesome-skills、immich、Argus（熱門巡覽新秀／合資格，暫不安裝）；…"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-10",
@@ -126,11 +133,11 @@
   "subject": "Ship the sparse-checkout fixture inside the skill so copy-in…"
  },
  "getzep/graphiti": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-19",
   "release": "v1.0.1",
   "release_date": "2026-12-17",
-  "sha": "cdb6ff92721d4b575ea7e5c70465b3cb0791552f",
-  "subject": "@67-luck has signed the CLA in getzep/graphiti#2185"
+  "sha": "4c32cfe993c1d9ef8f07ffa283b00cb65cec7985",
+  "subject": "@MEGH06 has signed the CLA in getzep/graphiti#2344"
  },
  "google/skills": {
   "commit_date": "2026-12-19",
@@ -140,11 +147,18 @@
   "subject": "No public description"
  },
  "heygen-com/hyperframes": {
+  "commit_date": "2026-12-20",
+  "release": "v0.10.56",
+  "release_date": "2026-12-20",
+  "sha": "a06b2f699b83fe53d987c3158f31c94f91ee1a5c",
+  "subject": "fix(cli): print sizes of 1 GiB and up in GB (#10543)"
+ },
+ "immich-app/immich": {
   "commit_date": "2026-12-19",
-  "release": "v0.10.50",
-  "release_date": "2026-12-19",
-  "sha": "d547411171e7cd41befa1a68a96f2985c6053866",
-  "subject": "chore(catalog): publish generated catalog (#6008)"
+  "release": "v4.0.0",
+  "release_date": "2026-12-18",
+  "sha": "57b42822b1d63d013e46cf47fe9d1dcaf47e54af",
+  "subject": "fix: bump example env to v4 (#34265)"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -155,17 +169,17 @@
  },
  "kajisho5/ffmpeg-skill": {
   "commit_date": "2026-12-19",
-  "release": "v4.40.41",
+  "release": "v4.40.43",
   "release_date": "2026-12-19",
-  "sha": "5d393606f424cab70e7591fac494b26305f8cd51",
-  "subject": "chore(release): bump version to 4.40.41 [skip ci]"
+  "sha": "69925be3fd4041630b760909738442b5b3cdc516",
+  "subject": "chore(release): bump version to 4.40.43 [skip ci]"
  },
  "koala73/worldmonitor": {
-  "commit_date": "2026-12-19",
+  "commit_date": "2026-12-20",
   "release": "v2.11.11",
   "release_date": "2026-12-07",
-  "sha": "8e0097c33093df949adf889f20acd3acd59e67ac",
-  "subject": "fix(eia): send an honest User-Agent to api.eia.gov (#12707)"
+  "sha": "2560d4cf4853c92e90b8e91fe9ff1d23287ace7b",
+  "subject": "fix(i18n): ship tab-bar Focus and map control keys in en.she…"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-12-18",
@@ -196,11 +210,11 @@
   "subject": "Have the omath code use defusedxml. (#3056)"
  },
  "microsoft/playwright": {
-  "commit_date": "2026-12-19",
+  "commit_date": "2026-12-20",
   "release": "v1.66.1",
   "release_date": "2026-12-18",
-  "sha": "e9e9edc4517c0c26113861c59b1a0708f7998671",
-  "subject": "fix(mcp): guide agents to read linked action snapshots (#448…"
+  "sha": "0aa8d818af7c5eb97223bfcebdbf34b10fa8f969",
+  "subject": "docs(java): fix the Route.fetch example (#44895)"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
@@ -231,11 +245,11 @@
   "subject": "Add the actionlint pre-commit hook (#8563)"
  },
  "shanraisshan/claude-code-best-practice": {
-  "commit_date": "2026-12-19",
+  "commit_date": "2026-12-20",
   "release": null,
   "release_date": null,
-  "sha": "33d3e286d8f5805b23b58bbe917aed1b1c60fbad",
-  "subject": "Update subagents report Last Updated badge to Dec 19, 2026 (…"
+  "sha": "f90361020893b281922f79a616341e61b5a95a04",
+  "subject": "Update Last Updated badge in subagents report"
  },
  "sherlock-project/sherlock": {
   "commit_date": "2026-12-18",
@@ -243,6 +257,13 @@
   "release_date": "2026-09-08",
   "sha": "9b8b14b1387c9a9bcf7f27207a5ee2a0eec1ac46",
   "subject": "update link to site list"
+ },
+ "sickn33/agentic-awesome-skills": {
+  "commit_date": "2026-12-20",
+  "release": "v22.8.0",
+  "release_date": "2026-12-19",
+  "sha": "b06bfc86300dd540b0a195970b5b89747b5f86ca",
+  "subject": "docs: show global and Python GitHub Trending peaks in one RE…"
  },
  "topoteretes/cognee": {
   "commit_date": "2026-12-19",
@@ -252,11 +273,11 @@
   "subject": "docs: Strengthen docstrings across the public API (RES-28) (…"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-19",
+  "commit_date": "2026-12-20",
   "release": null,
   "release_date": null,
-  "sha": "b901d2d0a40acacd16d72d6e4115e70d3355b71b",
-  "subject": "Merge pull request #1134 from tradermonty/feat/1102-ftd-even…"
+  "sha": "f081990fb2c65bd2a823ad5dc7addb09e3fd2f86",
+  "subject": "Merge pull request #1156 from tradermonty/fix/1152-close-ses…"
  },
  "yt-dlp/yt-dlp": {
   "commit_date": "2026-12-18",
