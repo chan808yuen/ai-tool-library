@@ -1,10 +1,10 @@
 {
  "AlexsJones/llmfit": {
-  "commit_date": "2026-12-20",
+  "commit_date": "2026-12-21",
   "release": "v1.1.26",
   "release_date": "2026-12-14",
-  "sha": "9fbcfdfcb67557e9703fdeeef45a99831eb59e8f",
-  "subject": "feat(mcp): expose kv_quant on plan_hardware (#1445)"
+  "sha": "1b4560a565da49770ab65f15cb2832ae2647a0f6",
+  "subject": "feat(tui): bench models of every running provider in Inferen…"
  },
  "CursorTouch/Windows-MCP": {
   "commit_date": "2026-12-14",
@@ -14,11 +14,11 @@
   "subject": "fix(watchdog): actually wait between degraded UIA rebuilds (…"
  },
  "D4Vinci/Scrapling": {
-  "commit_date": "2026-12-17",
+  "commit_date": "2026-12-21",
   "release": "v0.5.4",
   "release_date": "2026-12-13",
-  "sha": "dc33a21e0a5cb56ec7dfeff11b819b73ad4d6bb8",
-  "subject": "docs: update sponsors"
+  "sha": "b6d1bb2bf6b545038210027e6ddc4731cf1d7e40",
+  "subject": "docs: remove a sponsor"
  },
  "Halfofthesky/logic-reasoning-skills": {
   "commit_date": "2026-11-26",
@@ -56,11 +56,11 @@
   "subject": "fix(video_stitch): keep fractional source frame rates (#1046…"
  },
  "Ray-lea/Argus": {
-  "commit_date": "2026-12-20",
+  "commit_date": "2026-12-21",
   "release": "v0.9.1",
   "release_date": "2026-12-17",
-  "sha": "aa631b7c9ed7e951cb1be222b7ea8eaa3ec3a098",
-  "subject": "fix(ui): 屏幕阅读器在列表中朗读每行的名称与各列读数"
+  "sha": "811800705bc2a3ae55258a017d3d8745c1e1e19f",
+  "subject": "feat(ui): 进程页新增“分布”视图，以面积比较各程序的 CPU 与内存占用 (#467)"
  },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
@@ -70,25 +70,25 @@
   "subject": "Merge pull request #9 from Wangdev0/project-templates"
  },
  "ZhuLinsen/daily_stock_analysis": {
-  "commit_date": "2026-12-19",
-  "release": "v3.36.0",
-  "release_date": "2026-12-06",
-  "sha": "bc82188b023a8f7080d2b6a9392ddd8aba913bd5",
-  "subject": "fix: report insufficient data when no requested moving avera…"
+  "commit_date": "2026-12-20",
+  "release": "v3.37.0",
+  "release_date": "2026-12-20",
+  "sha": "793ab637ea63d504260c4c7beae4385996dcc7c3",
+  "subject": "docs: prepare v3.37.0 release notes (#2885)"
  },
  "ag-ui-protocol/ag-ui": {
-  "commit_date": "2026-12-19",
-  "release": "release/2026-12-18",
-  "release_date": "2026-12-18",
-  "sha": "1ff38611f020c2d171c289bcfe4e570b7927c269",
-  "subject": "Merge pull request #3542 from mattsp1290/codex/go-concrete-e…"
+  "commit_date": "2026-12-20",
+  "release": "release/2026-12-20",
+  "release_date": "2026-12-20",
+  "sha": "116e5c5cf72b225f2d4caa62ecc5f0efe4cc7545",
+  "subject": "Merge pull request #3699 from ag-ui-protocol/release/next"
  },
  "akfamily/akshare": {
-  "commit_date": "2026-12-19",
-  "release": "v1.20.82",
-  "release_date": "2026-12-19",
-  "sha": "898a6afbc3f386c3280170066afe9f65827b76aa",
-  "subject": "feat: 新增 25 个东方财富海外宏观接口，发布 1.20.82"
+  "commit_date": "2026-12-21",
+  "release": "v1.20.88",
+  "release_date": "2026-12-21",
+  "sha": "e754f2ed745fcaae81c206ac4434b5b3bead2c95",
+  "subject": "docs: 同步 llms.txt 类目列表与 search.md 类目示例输出，发布 1.20.88"
  },
  "anthropics/skills": {
   "commit_date": "2026-12-04",
@@ -115,8 +115,8 @@
   "commit_date": "2026-12-20",
   "release": null,
   "release_date": null,
-  "sha": "2e062899e8fece8edd250da564b000842761383e",
-  "subject": "參考名冊加入 agentic-awesome-skills、immich、Argus（熱門巡覽新秀／合資格，暫不安裝）；…"
+  "sha": "a7f0392d79b788c6b3d47808c94d84a93810aeb4",
+  "subject": "更新名冊：自動檢查記入新更新"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-10",
@@ -133,32 +133,32 @@
   "subject": "Ship the sparse-checkout fixture inside the skill so copy-in…"
  },
  "getzep/graphiti": {
-  "commit_date": "2026-12-19",
+  "commit_date": "2026-12-21",
   "release": "v1.0.1",
   "release_date": "2026-12-17",
-  "sha": "4c32cfe993c1d9ef8f07ffa283b00cb65cec7985",
-  "subject": "@MEGH06 has signed the CLA in getzep/graphiti#2344"
+  "sha": "2019b9229f3a7a32ffe1d760da53235dc66ad4f4",
+  "subject": "@jlx1999s has signed the CLA in getzep/graphiti#2362"
  },
  "google/skills": {
-  "commit_date": "2026-12-19",
+  "commit_date": "2026-12-21",
   "release": null,
   "release_date": null,
-  "sha": "4f45609398939b38c39045e4c1d0a184b99838ac",
-  "subject": "No public description"
+  "sha": "7a82f41ee9c481903c043c50e95e9f8f87a903df",
+  "subject": "Update outbound allowlist URL formatting across the google-c…"
  },
  "heygen-com/hyperframes": {
-  "commit_date": "2026-12-20",
-  "release": "v0.10.56",
+  "commit_date": "2026-12-21",
+  "release": "v0.10.58",
   "release_date": "2026-12-20",
-  "sha": "a06b2f699b83fe53d987c3158f31c94f91ee1a5c",
-  "subject": "fix(cli): print sizes of 1 GiB and up in GB (#10543)"
+  "sha": "59f8b5040bc9b0ebcd7a24cd7b6f853b33d9ec6b",
+  "subject": "feat(share): optional host hook to extend a fresh export bod…"
  },
  "immich-app/immich": {
-  "commit_date": "2026-12-19",
+  "commit_date": "2026-12-21",
   "release": "v4.0.0",
   "release_date": "2026-12-18",
-  "sha": "57b42822b1d63d013e46cf47fe9d1dcaf47e54af",
-  "subject": "fix: bump example env to v4 (#34265)"
+  "sha": "8e015820abe48ffabb04109da737ae049a4ddd1c",
+  "subject": "fix(native): avoid gamma underflow (#34317)"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -175,11 +175,11 @@
   "subject": "chore(release): bump version to 4.40.43 [skip ci]"
  },
  "koala73/worldmonitor": {
-  "commit_date": "2026-12-20",
+  "commit_date": "2026-12-21",
   "release": "v2.11.11",
   "release_date": "2026-12-07",
-  "sha": "2560d4cf4853c92e90b8e91fe9ff1d23287ace7b",
-  "subject": "fix(i18n): ship tab-bar Focus and map control keys in en.she…"
+  "sha": "fc6385fa28e912635e49daad3eeb36b9dfb3a067",
+  "subject": "fix(news): fetch feeds as the same browser Feed Validation u…"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-12-18",
@@ -210,11 +210,11 @@
   "subject": "Have the omath code use defusedxml. (#3056)"
  },
  "microsoft/playwright": {
-  "commit_date": "2026-12-20",
+  "commit_date": "2026-12-21",
   "release": "v1.66.1",
   "release_date": "2026-12-18",
-  "sha": "0aa8d818af7c5eb97223bfcebdbf34b10fa8f969",
-  "subject": "docs(java): fix the Route.fetch example (#44895)"
+  "sha": "84d4b8cf7e7fafe21393fc5f3c5cf339b7580e08",
+  "subject": "fix(dispatcher): reject children of disposed dispatchers (#4…"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-10-23",
@@ -245,25 +245,25 @@
   "subject": "Add the actionlint pre-commit hook (#8563)"
  },
  "shanraisshan/claude-code-best-practice": {
-  "commit_date": "2026-12-20",
+  "commit_date": "2026-12-21",
   "release": null,
   "release_date": null,
-  "sha": "f90361020893b281922f79a616341e61b5a95a04",
-  "subject": "Update Last Updated badge in subagents report"
+  "sha": "f19e0557f5c25c9149a7d5d6d241969b33c30304",
+  "subject": "Update Last Updated badge in subagents report to Dec 21, 202…"
  },
  "sherlock-project/sherlock": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-21",
   "release": "v0.16.2",
   "release_date": "2026-09-08",
-  "sha": "9b8b14b1387c9a9bcf7f27207a5ee2a0eec1ac46",
-  "subject": "update link to site list"
+  "sha": "51f1814b304c457635b812b20e7680c911417b87",
+  "subject": "fix(sites): fix Velog false positive"
  },
  "sickn33/agentic-awesome-skills": {
-  "commit_date": "2026-12-20",
-  "release": "v22.8.0",
-  "release_date": "2026-12-19",
-  "sha": "b06bfc86300dd540b0a195970b5b89747b5f86ca",
-  "subject": "docs: show global and Python GitHub Trending peaks in one RE…"
+  "commit_date": "2026-12-21",
+  "release": "v22.9.0",
+  "release_date": "2026-12-20",
+  "sha": "6f6997045ee17f2f4c03ce4888c8f8426e45423b",
+  "subject": "fix(web): cite the exact web catalog in AAS Research (#3449)"
  },
  "topoteretes/cognee": {
   "commit_date": "2026-12-19",
@@ -273,11 +273,11 @@
   "subject": "docs: Strengthen docstrings across the public API (RES-28) (…"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-20",
+  "commit_date": "2026-12-21",
   "release": null,
   "release_date": null,
-  "sha": "f081990fb2c65bd2a823ad5dc7addb09e3fd2f86",
-  "subject": "Merge pull request #1156 from tradermonty/fix/1152-close-ses…"
+  "sha": "de0ccc385bba674a4d735e88d231db147a02cc05",
+  "subject": "Merge pull request #1204 from tradermonty/fix/1192-kanchi-mi…"
  },
  "yt-dlp/yt-dlp": {
   "commit_date": "2026-12-18",
