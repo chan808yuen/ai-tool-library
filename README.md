@@ -19,3 +19,4 @@
 - llmfit：https://github.com/AlexsJones/llmfit
 - trivy：https://github.com/aquasecurity/trivy
 - Windows-MCP：https://github.com/CursorTouch/Windows-MCP
+- ui-ux-pro-max-skill：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
