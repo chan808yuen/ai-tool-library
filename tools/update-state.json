@@ -1,17 +1,17 @@
 {
  "AlexsJones/llmfit": {
-  "commit_date": "2026-12-24",
+  "commit_date": "2026-12-25",
   "release": "v1.1.27",
   "release_date": "2026-12-21",
-  "sha": "bdc8c3b13132d1ec3b3622fe3187730864fae9b5",
-  "subject": "fix(hardware): size AMD integrated GPUs on Linux from the GT…"
+  "sha": "f55c88cb08a8b88156f0bceaadbfad8d4a172a3c",
+  "subject": "data: community benchmark (intel-alder-lake-n-intel-graphics…"
  },
  "CursorTouch/Windows-MCP": {
-  "commit_date": "2026-12-24",
+  "commit_date": "2026-12-25",
   "release": "v0.9.1",
   "release_date": "2026-12-02",
-  "sha": "980f28f15fe38e197d6a7728887575ad5bce5d57",
-  "subject": "perf(snapshot): don't read off-screen elements of Chromium w…"
+  "sha": "0ca4c3bacf54a09ea362de92752579d60c704135",
+  "subject": "docs(readme): add CJstate and thirawat27 to the Arabic Maint…"
  },
  "D4Vinci/Scrapling": {
   "commit_date": "2026-12-23",
@@ -56,18 +56,18 @@
   "subject": "Link to DesignCode courses in the Skills introduction"
  },
  "OpenMontageInc/OpenMontage": {
-  "commit_date": "2026-12-18",
+  "commit_date": "2026-12-24",
   "release": null,
   "release_date": null,
-  "sha": "4daa0566053be270ee6109dee0b0c940bcce7301",
-  "subject": "fix(video_stitch): keep fractional source frame rates (#1046…"
+  "sha": "cdf36a075870201b164c1d865c00dbf7243c9ac0",
+  "subject": "fix(schema): edit_decisions accepts the Explainer scene prop…"
  },
  "Ray-lea/Argus": {
-  "commit_date": "2026-12-24",
+  "commit_date": "2026-12-25",
   "release": "v0.9.2",
   "release_date": "2026-12-21",
-  "sha": "214d10cf08586d63051ca07678e06bd9f8fe63e9",
-  "subject": "fix(ui): 从快捷面板、读数卡片或监控的菜单打开具体页面时，不再被默认页面覆盖"
+  "sha": "d0b2cde1e01593b53fc82116d837f223a056379c",
+  "subject": "docs: 说明 README 只为界面支持的语言提供"
  },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
@@ -92,17 +92,17 @@
  },
  "ag-ui-protocol/ag-ui": {
   "commit_date": "2026-12-24",
-  "release": "release/2026-12-22",
-  "release_date": "2026-12-22",
-  "sha": "eb899a7dd0e1c56b51ce31e9440d9bbdf973270f",
-  "subject": "Merge pull request #3741 from ranst91/fix/mastra-durable-clo…"
+  "release": "release/2026-12-24",
+  "release_date": "2026-12-24",
+  "sha": "7cc6f5c7a83e092e0b34a6770e41e49982968b88",
+  "subject": "Merge pull request #3751 from ag-ui-protocol/release/sdk-ts-…"
  },
  "akfamily/akshare": {
-  "commit_date": "2026-12-23",
+  "commit_date": "2026-12-25",
   "release": "v1.20.94",
   "release_date": "2026-12-23",
-  "sha": "9cea01033bb4d11e14780bd55ff7a28d3346e7b8",
-  "subject": "fix(futures): 统一 futures_spot_price_daily 参数错误信息并补充离线测试"
+  "sha": "f3045e7a5368ed534376cf9274222e76e0d3586f",
+  "subject": "build(deps): 从 dev 组移除未使用的 mplfinance"
  },
  "anthropics/skills": {
   "commit_date": "2026-12-22",
@@ -112,11 +112,11 @@
   "subject": "Update claude-api skill: Claude Opus 5.6, Claude Sonnet 5.6,…"
  },
  "aquasecurity/trivy": {
-  "commit_date": "2026-12-24",
+  "commit_date": "2026-12-25",
   "release": "v0.77.0",
   "release_date": "2026-12-01",
-  "sha": "443544b89715742aa3a33bdc31187982e67731e6",
-  "subject": "fix(python): parse tab-separated requirements in requirement…"
+  "sha": "b2f6600b80d2763e67901dc84b5a028efc8f6d65",
+  "subject": "feat(sbom): write vulnerabilities to SPDX 3.0 (#11892)"
  },
  "cathrynlavery/diagram-design": {
   "commit_date": "2026-12-22",
@@ -129,8 +129,8 @@
   "commit_date": "2026-12-24",
   "release": null,
   "release_date": null,
-  "sha": "46025cc0597e5f7e492e1b2ab2d88ed1122b6cd7",
-  "subject": "README 加入 ui-ux-pro-max-skill（已安裝並實測）；參考名冊加入 n8n；分類附錄同步更新"
+  "sha": "504a675af08e39298b13b6448eef14aa2df1b192",
+  "subject": "更新名冊：自動檢查記入新更新"
  },
  "chan808yuen/design-library": {
   "commit_date": "2026-12-10",
@@ -147,25 +147,25 @@
   "subject": "Ship the sparse-checkout fixture inside the skill so copy-in…"
  },
  "getzep/graphiti": {
-  "commit_date": "2026-12-24",
+  "commit_date": "2026-12-25",
   "release": "v1.0.1",
   "release_date": "2026-12-17",
-  "sha": "25279ec4ce3bb15c31adfd3bcd4f37093de8c099",
-  "subject": "@rezian33 has signed the CLA in getzep/graphiti#2384"
+  "sha": "6a2a9daa06ea75c8e6f3aec362aba04273db78a9",
+  "subject": "@CJstate has signed the CLA in getzep/graphiti#2333"
  },
  "google/skills": {
-  "commit_date": "2026-12-23",
+  "commit_date": "2026-12-24",
   "release": null,
   "release_date": null,
-  "sha": "1b23be6297ecd234c1c6844b7222c5c2239a0c98",
-  "subject": "Fix three contradictions across the Cloud Monitoring and ale…"
+  "sha": "89b3b354b947a4a19d5f729591f52c4542526eb4",
+  "subject": "litert-google-tensor 2.0.2: update Developer Device Platform…"
  },
  "heygen-com/hyperframes": {
-  "commit_date": "2026-12-24",
-  "release": "v0.10.68",
-  "release_date": "2026-12-24",
-  "sha": "10def708f10b225f43243c1076ce219ebb77c9b6",
-  "subject": "fix(core): a jump on iPhone no longer loads the next clip a …"
+  "commit_date": "2026-12-25",
+  "release": "v0.10.71",
+  "release_date": "2026-12-25",
+  "sha": "7c09b18988346d5a7d28bf47c5b6b4b5bfd6149a",
+  "subject": "docs: the 0.10.71 notes name every file the history keeps (#…"
  },
  "immich-app/immich": {
   "commit_date": "2026-12-24",
@@ -182,18 +182,18 @@
   "subject": "Update CONTRIBUTING.md"
  },
  "kajisho5/ffmpeg-skill": {
-  "commit_date": "2026-12-22",
+  "commit_date": "2026-12-24",
   "release": "v4.40.43",
   "release_date": "2026-12-19",
-  "sha": "6e452fe4f3f1d15787a02c061e4a7736bf1fa2b6",
-  "subject": "chore(release): bump version to 4.40.44 [skip ci]"
+  "sha": "1613a319640d3c7795ead88772e50317bb980723",
+  "subject": "Merge pull request #950 from kajisho5/claude/verify-by-looki…"
  },
  "koala73/worldmonitor": {
-  "commit_date": "2026-12-24",
+  "commit_date": "2026-12-25",
   "release": "v2.11.11",
   "release_date": "2026-12-07",
-  "sha": "855c8728f8622e3e9a52bb0980a8c2838ca3b4c7",
-  "subject": "fix(cross-strait): retry an empty MND list response through …"
+  "sha": "fa2d40174f9ad8416101ed8058dd8892444b0379",
+  "subject": "perf(ci): check out at depth 1 and fetch history beside the …"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-12-18",
@@ -227,15 +227,15 @@
   "commit_date": "2026-12-24",
   "release": "v1.66.1",
   "release_date": "2026-12-18",
-  "sha": "2f0ecd695e14ee0ea228030fe382326150d27805",
-  "subject": "fix(mcp): do not create a tab when listing empty tabs (#4497…"
+  "sha": "d1e04e6a123802949452704adbae8126e7f86165",
+  "subject": "fix(mcp): report extension disconnection when closing the br…"
  },
  "n8n-io/n8n": {
-  "commit_date": "2026-12-24",
+  "commit_date": "2026-12-25",
   "release": "n8n@3.7.6",
   "release_date": "2026-12-24",
-  "sha": "5dc1db5c8bfce911e0b387f8c60714137f059ed7",
-  "subject": "feat(core): Delete the stored content of an agent's private …"
+  "sha": "06cd6372c4a502112bb95f6bad34e3853d2e1c6d",
+  "subject": "chore: Update e2e impact map (#48708)"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-12-21",
@@ -245,11 +245,11 @@
   "subject": "Security hotfix: bind server Neo4j account to NEO4J_URI, req…"
  },
  "nextlevelbuilder/ui-ux-pro-max-skill": {
-  "commit_date": "2026-12-24",
+  "commit_date": "2026-12-25",
   "release": "v2.15.0",
   "release_date": "2026-08-13",
-  "sha": "813772fca40395c162d07851e652ce9f01d1c0f1",
-  "subject": "fix(stack): scope MCP pre-approval to the bundled servers (#…"
+  "sha": "e9d49eefb2d06d74e558456a66f664bd4c3e9486",
+  "subject": "fix(gallery): turn ranges and notes in CSS keywords into val…"
  },
  "obsidianmd/obsidian-skills": {
   "commit_date": "2026-12-14",
@@ -273,11 +273,11 @@
   "subject": "Remove redundant spider middleware module docstrings (#8615)"
  },
  "shanraisshan/claude-code-best-practice": {
-  "commit_date": "2026-12-24",
+  "commit_date": "2026-12-25",
   "release": null,
   "release_date": null,
-  "sha": "939bdaa39d80025f20c1497b024df48790fc4e01",
-  "subject": "Update Last Updated badge and Claude Code version in subagen…"
+  "sha": "82e4896eadffe4c72841c68def3e1b72cd68f3e3",
+  "subject": "Update subagents report Last Updated badge to Dec 25, 2026"
  },
  "sherlock-project/sherlock": {
   "commit_date": "2026-12-24",
@@ -287,11 +287,11 @@
   "subject": "Merge pull request #3383 from sherlock-project/site-health-c…"
  },
  "sickn33/agentic-awesome-skills": {
-  "commit_date": "2026-12-23",
-  "release": "v23.2.0",
-  "release_date": "2026-12-23",
-  "sha": "b1f2faafe4493431ea42b85ca1172bef8d63f47f",
-  "subject": "chore: release v23.2.0 (#3539)"
+  "commit_date": "2026-12-25",
+  "release": "v23.3.0",
+  "release_date": "2026-12-24",
+  "sha": "45678770bf069ea32d8d3bbed34496e2ce6f1c74",
+  "subject": "CI Win – consolidate policy, evidence and test scheduling im…"
  },
  "topoteretes/cognee": {
   "commit_date": "2026-12-24",
@@ -301,11 +301,11 @@
   "subject": "Release v1.6.19 (#7370)"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-24",
+  "commit_date": "2026-12-25",
   "release": null,
   "release_date": null,
-  "sha": "a9328fcb2568b5af3b01a1dd3575caf4e0a7d31e",
-  "subject": "Merge pull request #1273 from tradermonty/feat/1077-trial-le…"
+  "sha": "3c75788f3558ae016acef12800ad1d3c8fe6c49d",
+  "subject": "ci(smoke): run the nightly package smoke from the .skill arc…"
  },
  "yt-dlp/yt-dlp": {
   "commit_date": "2026-12-22",
