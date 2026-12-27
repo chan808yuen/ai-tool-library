@@ -1,10 +1,10 @@
 {
  "AlexsJones/llmfit": {
-  "commit_date": "2026-12-26",
+  "commit_date": "2026-12-27",
   "release": "v1.1.27",
   "release_date": "2026-12-21",
-  "sha": "8b3762af1af99f42bead8554b87b50db4b736cb6",
-  "subject": "fix(scoring): guard task benchmark family matching against p…"
+  "sha": "599362a3aea17ae887f1bae967f11ef3e82b1516",
+  "subject": "feat(tui): switch filter lists with one click (#1501)"
  },
  "CursorTouch/Windows-MCP": {
   "commit_date": "2026-12-25",
@@ -63,11 +63,11 @@
   "subject": "fix(schema): edit_decisions accepts the Explainer scene prop…"
  },
  "Ray-lea/Argus": {
-  "commit_date": "2026-12-26",
+  "commit_date": "2026-12-27",
   "release": "v0.9.2",
   "release_date": "2026-12-21",
-  "sha": "f22e9465057058af31616d0e682d36c60b821132",
-  "subject": "feat(ui): 列表搜索支持按字段组合筛选并自动补全 (#862)"
+  "sha": "9c0a28e6d082fd967ff4740adbe41cecd2151f90",
+  "subject": "fix: 官网发布支持仅授权单个 R2 桶的部署令牌"
  },
  "Wangdev0/ebti": {
   "commit_date": "2026-12-01",
@@ -80,8 +80,8 @@
   "commit_date": "2026-12-26",
   "release": "v3.37.0",
   "release_date": "2026-12-20",
-  "sha": "f601825828c7b0b86213c0ffe1c2695659b4b3e0",
-  "subject": "fix(ci): restore automatic human review checks under GitHub'…"
+  "sha": "80f05822397445f4fffb12cea18c8a6f7b871705",
+  "subject": "fix(report): 合并报告诊断，优化新闻分析与摘要兜底 (#2944)"
  },
  "affaan-m/ECC": {
   "commit_date": "2026-12-23",
@@ -119,17 +119,17 @@
   "subject": "feat(sbom): write vulnerabilities to SPDX 3.0 (#11892)"
  },
  "cathrynlavery/diagram-design": {
-  "commit_date": "2026-12-22",
-  "release": null,
-  "release_date": null,
-  "sha": "aadb0331b392a43329d6bae45f5976e22a519a24",
-  "subject": "chore(release): bump plugin manifests to 2.6.283"
+  "commit_date": "2026-12-26",
+  "release": "v2.6.286",
+  "release_date": "2026-12-26",
+  "sha": "987b52658a9dd4f1677a9fdd44c26c41d259bda4",
+  "subject": "chore(release): bump plugin manifests to 2.6.286"
  },
  "chan808yuen/ai-tool-library": {
-  "commit_date": "2026-12-25",
+  "commit_date": "2026-12-26",
   "release": null,
   "release_date": null,
-  "sha": "043c4ecc97b6e2dd7f5d36c91b8e1799a062e54e",
+  "sha": "e928a97e107f8681d362e85e0a561e022622d711",
   "subject": "更新名冊：自動檢查記入新更新"
  },
  "chan808yuen/design-library": {
@@ -154,25 +154,25 @@
   "subject": "@CJstate has signed the CLA in getzep/graphiti#2333"
  },
  "google/skills": {
-  "commit_date": "2026-12-24",
+  "commit_date": "2026-12-27",
   "release": null,
   "release_date": null,
-  "sha": "89b3b354b947a4a19d5f729591f52c4542526eb4",
-  "subject": "litert-google-tensor 2.0.2: update Developer Device Platform…"
+  "sha": "d2539b36e10eaa0bdf82cd317e7c2474e36b86a1",
+  "subject": "Update google-cloud-networking-observability (v1.1.3) to cla…"
  },
  "heygen-com/hyperframes": {
-  "commit_date": "2026-12-26",
-  "release": "v0.10.74",
-  "release_date": "2026-12-26",
-  "sha": "a407c084a6075ca87f1cbca4b59f9b30b5b8f303",
-  "subject": "fix(studio-server): a drop stays one undo step while another…"
+  "commit_date": "2026-12-27",
+  "release": "v0.10.78",
+  "release_date": "2026-12-27",
+  "sha": "142f4de5994e0029a892e40132c81eb2fa7062fb",
+  "subject": "fix(registry): keep regions visible in Spain map exports (#1…"
  },
  "immich-app/immich": {
   "commit_date": "2026-12-26",
   "release": "v4.0.1",
   "release_date": "2026-12-21",
-  "sha": "18a49e627ffde727216f720b693f501db71f21a5",
-  "subject": "fix(web): broken search bar layout on mobile (#34541)"
+  "sha": "9fb8ce76f51f86d7d84e876dc7628e8fc3f00278",
+  "subject": "chore: strip tests from venv (#34550)"
  },
  "janestreet/agent_skills": {
   "commit_date": "2026-11-30",
@@ -182,18 +182,18 @@
   "subject": "Update CONTRIBUTING.md"
  },
  "kajisho5/ffmpeg-skill": {
-  "commit_date": "2026-12-26",
-  "release": "v5.4.0",
+  "commit_date": "2026-12-27",
+  "release": "v5.5.1",
   "release_date": "2026-12-26",
-  "sha": "65e295532256794020504e21e223c275b6d6a603",
-  "subject": "5.4.0: --focus right@4, and every command asks FFmpeg less (…"
+  "sha": "026e68268e1c157906bfe4746bb7ca6c4d580de0",
+  "subject": "Merge pull request #976 from yossufyahya2000/docs/add-halfde…"
  },
  "koala73/worldmonitor": {
-  "commit_date": "2026-12-26",
+  "commit_date": "2026-12-27",
   "release": "v2.11.11",
   "release_date": "2026-12-07",
-  "sha": "f432072422287a49a12a9d9c5005b423c162df10",
-  "subject": "feat(readouts): track RSS country compression in the daily d…"
+  "sha": "3961a499fda7d1226fbc1b1182bb3fe59503b45f",
+  "subject": "perf(relay): read five users' channels at once, and finish t…"
  },
  "makenotion/notion-mcp-server": {
   "commit_date": "2026-12-18",
@@ -227,15 +227,15 @@
   "commit_date": "2026-12-26",
   "release": "v1.66.1",
   "release_date": "2026-12-18",
-  "sha": "e37c0154b5ba3016ff215a628dd05238c6c993e7",
-  "subject": "fix(mcp): redact sensitive headers in tool error call logs (…"
+  "sha": "08ed21cb8b9bf5257839baf867acffcb5a1e2ad4",
+  "subject": "fix(mcp): preserve binary network request bodies (#45011)"
  },
  "n8n-io/n8n": {
-  "commit_date": "2026-12-26",
+  "commit_date": "2026-12-27",
   "release": "n8n@3.7.6",
   "release_date": "2026-12-24",
-  "sha": "869534c3789dd5eae489ba00ddeef7612e8f0443",
-  "subject": "chore: Update e2e impact map (#48741)"
+  "sha": "e6850bf6a3625196c41cc3d57029926d280a8b18",
+  "subject": "chore: Update e2e impact map (#48756)"
  },
  "neo4j-labs/llm-graph-builder": {
   "commit_date": "2026-12-21",
@@ -245,11 +245,11 @@
   "subject": "Security hotfix: bind server Neo4j account to NEO4J_URI, req…"
  },
  "nextlevelbuilder/ui-ux-pro-max-skill": {
-  "commit_date": "2026-12-26",
+  "commit_date": "2026-12-27",
   "release": "v2.15.0",
   "release_date": "2026-08-13",
-  "sha": "05005b894a4aea3a95158811623df70d3e7ce00d",
-  "subject": "fix(cli): install global Windsurf and OpenCode skills where …"
+  "sha": "6232af2d96dd32274d7fbbac67c3ae3f3fffc71d",
+  "subject": "fix(manifests): advertise all 23 stacks and every supported …"
  },
  "obsidianmd/obsidian-skills": {
   "commit_date": "2026-12-14",
@@ -266,18 +266,18 @@
   "subject": "Version 1.9.0"
  },
  "scrapy/scrapy": {
-  "commit_date": "2026-12-22",
+  "commit_date": "2026-12-26",
   "release": "2.20.0",
   "release_date": "2026-11-06",
-  "sha": "5a327c210739f002b1ab422f1d1a4b332df826a3",
-  "subject": "Remove redundant spider middleware module docstrings (#8615)"
+  "sha": "7fe6b3c90a273d1a749fbb363731e9c9361d17bc",
+  "subject": "Read every cache control header line (#8605)"
  },
  "shanraisshan/claude-code-best-practice": {
-  "commit_date": "2026-12-26",
+  "commit_date": "2026-12-27",
   "release": null,
   "release_date": null,
-  "sha": "b2e884c5ba80373b558fb5a6aa3bb78ef71d0706",
-  "subject": "Update subagents report Last Updated badge to Dec 26, 2026"
+  "sha": "589ae3a09f5912c8ed107d5bc77fbf3405c5f4bb",
+  "subject": "Update Last Updated badge in subagents report to Dec 27, 202…"
  },
  "sherlock-project/sherlock": {
   "commit_date": "2026-12-26",
@@ -287,11 +287,11 @@
   "subject": "Merge pull request #3393 from rakeshsinghrawat107/remove/spl…"
  },
  "sickn33/agentic-awesome-skills": {
-  "commit_date": "2026-12-25",
-  "release": "v23.4.0",
-  "release_date": "2026-12-25",
-  "sha": "52ba43324506791ece6c93a3dbe6d335635eecb6",
-  "subject": "chore: release v23.4.0 (#3615)"
+  "commit_date": "2026-12-26",
+  "release": "v23.5.0",
+  "release_date": "2026-12-26",
+  "sha": "c7653760d6f391bbca379131ddd414360d3a27c9",
+  "subject": "chore: release v23.5.0 (#3644)"
  },
  "topoteretes/cognee": {
   "commit_date": "2026-12-24",
@@ -301,17 +301,17 @@
   "subject": "Release v1.6.19 (#7370)"
  },
  "tradermonty/claude-trading-skills": {
-  "commit_date": "2026-12-26",
+  "commit_date": "2026-12-27",
   "release": null,
   "release_date": null,
-  "sha": "5c150c69d2d45cfed7da7ac05169263036199ec1",
-  "subject": "Exclude incomplete events from Market News Analyst rankings …"
+  "sha": "225337af3d8e93b9b093999e91f5a480f6e86d96",
+  "subject": "Merge pull request #1329 from takusaotome/fix/196-coach-chas…"
  },
  "yt-dlp/yt-dlp": {
-  "commit_date": "2026-12-22",
+  "commit_date": "2026-12-26",
   "release": "2026.12.12",
   "release_date": "2026-12-13",
-  "sha": "525b8ebc637f3b8c85172755d6a606bd741b4080",
-  "subject": "Add minimum required system glibc notice to linux binaries (…"
+  "sha": "526601c4a3910b18638c9def33cb677dfa901317",
+  "subject": "[ci] Update 2 actions in 2 workflows (#18186)"
  }
 }
