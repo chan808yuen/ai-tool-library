@@ -21,3 +21,5 @@
 - Windows-MCP：https://github.com/CursorTouch/Windows-MCP
 - ui-ux-pro-max-skill：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 - MinerU：https://github.com/opendatalab/MinerU
+- Agent-Reach：https://github.com/Panniantong/Agent-Reach
+- magic-scraper：https://github.com/Abomination81/magic-scraper
