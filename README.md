@@ -24,3 +24,4 @@
 - Agent-Reach：https://github.com/Panniantong/Agent-Reach
 - magic-scraper：https://github.com/Abomination81/magic-scraper
 - mili-tts：https://github.com/kevinzhow/mili-tts
+- obscura：https://github.com/h4ckf0r0day/obscura
