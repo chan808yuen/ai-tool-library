@@ -23,3 +23,4 @@
 - MinerU：https://github.com/opendatalab/MinerU
 - Agent-Reach：https://github.com/Panniantong/Agent-Reach
 - magic-scraper：https://github.com/Abomination81/magic-scraper
+- mili-tts：https://github.com/kevinzhow/mili-tts
